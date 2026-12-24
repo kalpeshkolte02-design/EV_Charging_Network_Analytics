@@ -1,0 +1,2501 @@
+CustomerID,CustomerSegment,VehicleType,VehicleBrand,MembershipTier,HomeCity
+CU00001,Ride-hailing,Hatchback,Other,Silver,Delhi
+CU00002,Ride-hailing,SUV,BYD,Silver,Delhi
+CU00003,Individual,Sedan,Ola,Gold,Hyderabad
+CU00004,Individual,SUV,Ather,Fleet,Chennai
+CU00005,Individual,Hatchback,BYD,Silver,Hyderabad
+CU00006,Individual,Hatchback,Ola,Gold,Chennai
+CU00007,Ride-hailing,Delivery Van,MG,Fleet,Delhi
+CU00008,Corporate,Hatchback,Ola,Standard,Delhi
+CU00009,Corporate,Two-wheeler,MG,Gold,Chennai
+CU00010,Individual,SUV,BYD,Fleet,Chennai
+CU00011,Ride-hailing,SUV,Hyundai,Silver,Ahmedabad
+CU00012,Ride-hailing,Sedan,BYD,Fleet,Mumbai
+CU00013,Corporate,SUV,Mahindra,Fleet,Chennai
+CU00014,Ride-hailing,Two-wheeler,Other,Silver,Jaipur
+CU00015,Fleet,Hatchback,BYD,Gold,Pune
+CU00016,Fleet,SUV,Mahindra,Silver,Bengaluru
+CU00017,Individual,Hatchback,Mahindra,Fleet,Pune
+CU00018,Ride-hailing,Two-wheeler,Mahindra,Fleet,Jaipur
+CU00019,Ride-hailing,Sedan,Hyundai,Standard,Pune
+CU00020,Ride-hailing,Sedan,Hyundai,Fleet,Mumbai
+CU00021,Fleet,Hatchback,Other,Silver,Jaipur
+CU00022,Corporate,Two-wheeler,Ola,Fleet,Bengaluru
+CU00023,Ride-hailing,Two-wheeler,BYD,Silver,Hyderabad
+CU00024,Ride-hailing,Sedan,BYD,Fleet,Pune
+CU00025,Corporate,Sedan,BYD,Gold,Chennai
+CU00026,Individual,Sedan,Hyundai,Silver,Ahmedabad
+CU00027,Fleet,Sedan,MG,Fleet,Ahmedabad
+CU00028,Corporate,Delivery Van,Other,Fleet,Mumbai
+CU00029,Fleet,Two-wheeler,Ola,Standard,Ahmedabad
+CU00030,Ride-hailing,Hatchback,Ather,Gold,Ahmedabad
+CU00031,Ride-hailing,Delivery Van,Mahindra,Fleet,Delhi
+CU00032,Corporate,Two-wheeler,Other,Standard,Ahmedabad
+CU00033,Corporate,Two-wheeler,Hyundai,Fleet,Bengaluru
+CU00034,Individual,Two-wheeler,Tata,Standard,Ahmedabad
+CU00035,Fleet,Two-wheeler,Hyundai,Standard,Hyderabad
+CU00036,Ride-hailing,SUV,Mahindra,Fleet,Chennai
+CU00037,Corporate,Two-wheeler,BYD,Fleet,Hyderabad
+CU00038,Individual,Two-wheeler,Tata,Standard,Chennai
+CU00039,Fleet,Hatchback,Tata,Standard,Delhi
+CU00040,Fleet,Hatchback,Hyundai,Silver,Bengaluru
+CU00041,Ride-hailing,Hatchback,Mahindra,Fleet,Hyderabad
+CU00042,Corporate,Sedan,MG,Silver,Hyderabad
+CU00043,Individual,Delivery Van,Tata,Gold,Ahmedabad
+CU00044,Ride-hailing,Sedan,MG,Silver,Pune
+CU00045,Corporate,Delivery Van,MG,Standard,Chennai
+CU00046,Ride-hailing,SUV,MG,Gold,Mumbai
+CU00047,Ride-hailing,Two-wheeler,MG,Fleet,Chennai
+CU00048,Ride-hailing,Sedan,Ola,Silver,Hyderabad
+CU00049,Ride-hailing,Two-wheeler,Ola,Gold,Chennai
+CU00050,Fleet,Hatchback,BYD,Fleet,Delhi
+CU00051,Ride-hailing,Delivery Van,Ola,Gold,Mumbai
+CU00052,Ride-hailing,SUV,Hyundai,Fleet,Delhi
+CU00053,Corporate,SUV,Ather,Gold,Hyderabad
+CU00054,Individual,Delivery Van,Mahindra,Standard,Delhi
+CU00055,Ride-hailing,Two-wheeler,Mahindra,Fleet,Jaipur
+CU00056,Ride-hailing,Hatchback,MG,Gold,Delhi
+CU00057,Ride-hailing,Sedan,BYD,Gold,Jaipur
+CU00058,Corporate,Two-wheeler,Ather,Gold,Jaipur
+CU00059,Corporate,SUV,BYD,Silver,Pune
+CU00060,Fleet,SUV,MG,Silver,Delhi
+CU00061,Fleet,Two-wheeler,BYD,Gold,Pune
+CU00062,Fleet,SUV,Mahindra,Gold,Bengaluru
+CU00063,Corporate,Hatchback,Hyundai,Gold,Mumbai
+CU00064,Individual,Delivery Van,BYD,Silver,Jaipur
+CU00065,Individual,Hatchback,BYD,Fleet,Jaipur
+CU00066,Ride-hailing,SUV,Hyundai,Standard,Hyderabad
+CU00067,Ride-hailing,Hatchback,MG,Fleet,Jaipur
+CU00068,Individual,Delivery Van,Tata,Silver,Bengaluru
+CU00069,Corporate,Hatchback,Mahindra,Standard,Ahmedabad
+CU00070,Fleet,Delivery Van,Ola,Fleet,Jaipur
+CU00071,Corporate,Delivery Van,Ola,Gold,Mumbai
+CU00072,Individual,Sedan,Mahindra,Gold,Pune
+CU00073,Fleet,Sedan,Hyundai,Standard,Bengaluru
+CU00074,Individual,Two-wheeler,Other,Fleet,Hyderabad
+CU00075,Individual,Sedan,BYD,Gold,Jaipur
+CU00076,Individual,Sedan,BYD,Silver,Ahmedabad
+CU00077,Individual,Delivery Van,Mahindra,Silver,Hyderabad
+CU00078,Fleet,Hatchback,Tata,Silver,Hyderabad
+CU00079,Corporate,Two-wheeler,MG,Fleet,Hyderabad
+CU00080,Ride-hailing,SUV,Other,Fleet,Pune
+CU00081,Individual,Two-wheeler,Ather,Gold,Mumbai
+CU00082,Individual,Sedan,Tata,Gold,Mumbai
+CU00083,Fleet,Two-wheeler,Other,Gold,Bengaluru
+CU00084,Ride-hailing,Two-wheeler,MG,Fleet,Chennai
+CU00085,Ride-hailing,SUV,Ather,Standard,Bengaluru
+CU00086,Corporate,Two-wheeler,Other,Gold,Ahmedabad
+CU00087,Individual,Two-wheeler,MG,Gold,Hyderabad
+CU00088,Corporate,Hatchback,Ola,Standard,Jaipur
+CU00089,Ride-hailing,Hatchback,Mahindra,Gold,Jaipur
+CU00090,Ride-hailing,Hatchback,Mahindra,Gold,Bengaluru
+CU00091,Corporate,Two-wheeler,Other,Standard,Mumbai
+CU00092,Fleet,Sedan,BYD,Standard,Ahmedabad
+CU00093,Individual,Sedan,MG,Fleet,Pune
+CU00094,Fleet,Two-wheeler,BYD,Gold,Ahmedabad
+CU00095,Ride-hailing,Two-wheeler,Mahindra,Fleet,Bengaluru
+CU00096,Ride-hailing,Sedan,Hyundai,Standard,Hyderabad
+CU00097,Ride-hailing,SUV,BYD,Standard,Hyderabad
+CU00098,Corporate,Delivery Van,Other,Silver,Jaipur
+CU00099,Ride-hailing,SUV,Ather,Fleet,Jaipur
+CU00100,Corporate,Sedan,Mahindra,Fleet,Delhi
+CU00101,Ride-hailing,Hatchback,Ather,Fleet,Ahmedabad
+CU00102,Ride-hailing,Sedan,Other,Standard,Bengaluru
+CU00103,Corporate,Hatchback,Other,Standard,Jaipur
+CU00104,Individual,Sedan,Ola,Silver,Pune
+CU00105,Ride-hailing,SUV,Ather,Fleet,Pune
+CU00106,Corporate,Delivery Van,Ola,Gold,Jaipur
+CU00107,Individual,Delivery Van,MG,Silver,Hyderabad
+CU00108,Fleet,Hatchback,Ola,Standard,Pune
+CU00109,Ride-hailing,Sedan,BYD,Standard,Mumbai
+CU00110,Corporate,Hatchback,BYD,Gold,Chennai
+CU00111,Ride-hailing,Sedan,Mahindra,Fleet,Bengaluru
+CU00112,Fleet,Sedan,MG,Fleet,Delhi
+CU00113,Ride-hailing,Delivery Van,Hyundai,Silver,Jaipur
+CU00114,Corporate,Two-wheeler,BYD,Standard,Jaipur
+CU00115,Corporate,Delivery Van,Hyundai,Standard,Jaipur
+CU00116,Corporate,Delivery Van,BYD,Fleet,Hyderabad
+CU00117,Ride-hailing,SUV,Mahindra,Fleet,Jaipur
+CU00118,Individual,Sedan,Ola,Gold,Hyderabad
+CU00119,Corporate,Hatchback,Ola,Gold,Mumbai
+CU00120,Individual,Delivery Van,Other,Gold,Delhi
+CU00121,Corporate,Sedan,Mahindra,Gold,Bengaluru
+CU00122,Individual,Hatchback,BYD,Fleet,Mumbai
+CU00123,Corporate,Sedan,MG,Gold,Chennai
+CU00124,Ride-hailing,Sedan,Mahindra,Silver,Chennai
+CU00125,Corporate,Sedan,BYD,Fleet,Hyderabad
+CU00126,Corporate,Hatchback,Other,Standard,Bengaluru
+CU00127,Fleet,Two-wheeler,Ather,Standard,Ahmedabad
+CU00128,Individual,SUV,MG,Fleet,Chennai
+CU00129,Corporate,Delivery Van,Ola,Gold,Pune
+CU00130,Fleet,Two-wheeler,Tata,Gold,Delhi
+CU00131,Individual,Two-wheeler,BYD,Fleet,Pune
+CU00132,Fleet,Hatchback,Tata,Gold,Jaipur
+CU00133,Individual,Hatchback,Mahindra,Silver,Ahmedabad
+CU00134,Ride-hailing,SUV,Ola,Silver,Ahmedabad
+CU00135,Individual,Two-wheeler,Ola,Gold,Mumbai
+CU00136,Corporate,Sedan,Other,Fleet,Delhi
+CU00137,Corporate,Hatchback,Ather,Gold,Mumbai
+CU00138,Ride-hailing,SUV,Mahindra,Standard,Jaipur
+CU00139,Individual,Sedan,Tata,Standard,Chennai
+CU00140,Fleet,Sedan,Mahindra,Standard,Delhi
+CU00141,Fleet,Sedan,Ather,Silver,Mumbai
+CU00142,Corporate,Sedan,Hyundai,Gold,Bengaluru
+CU00143,Individual,Hatchback,Hyundai,Standard,Chennai
+CU00144,Fleet,Delivery Van,Ather,Standard,Bengaluru
+CU00145,Corporate,Hatchback,Hyundai,Fleet,Pune
+CU00146,Individual,Two-wheeler,Other,Gold,Pune
+CU00147,Ride-hailing,Delivery Van,Mahindra,Standard,Hyderabad
+CU00148,Ride-hailing,Hatchback,Tata,Fleet,Ahmedabad
+CU00149,Ride-hailing,Hatchback,Other,Fleet,Pune
+CU00150,Individual,SUV,Hyundai,Standard,Bengaluru
+CU00151,Corporate,Delivery Van,Ather,Fleet,Hyderabad
+CU00152,Ride-hailing,Delivery Van,Ola,Standard,Pune
+CU00153,Fleet,Two-wheeler,Other,Silver,Ahmedabad
+CU00154,Corporate,Two-wheeler,Ola,Fleet,Pune
+CU00155,Corporate,Two-wheeler,Ather,Gold,Chennai
+CU00156,Fleet,Two-wheeler,MG,Standard,Pune
+CU00157,Individual,Two-wheeler,MG,Gold,Bengaluru
+CU00158,Individual,Delivery Van,Ather,Standard,Ahmedabad
+CU00159,Corporate,Two-wheeler,Tata,Gold,Hyderabad
+CU00160,Corporate,Hatchback,Mahindra,Silver,Jaipur
+CU00161,Fleet,Hatchback,Ather,Gold,Pune
+CU00162,Corporate,Delivery Van,Mahindra,Fleet,Mumbai
+CU00163,Corporate,Hatchback,Hyundai,Gold,Hyderabad
+CU00164,Corporate,SUV,Tata,Silver,Bengaluru
+CU00165,Ride-hailing,Hatchback,Hyundai,Standard,Pune
+CU00166,Fleet,Two-wheeler,Ola,Fleet,Chennai
+CU00167,Fleet,SUV,BYD,Gold,Pune
+CU00168,Individual,Sedan,Hyundai,Standard,Pune
+CU00169,Corporate,Two-wheeler,Ola,Fleet,Jaipur
+CU00170,Ride-hailing,SUV,Mahindra,Standard,Chennai
+CU00171,Ride-hailing,Hatchback,BYD,Fleet,Hyderabad
+CU00172,Individual,Sedan,Ola,Standard,Mumbai
+CU00173,Fleet,SUV,Mahindra,Silver,Hyderabad
+CU00174,Corporate,SUV,MG,Standard,Jaipur
+CU00175,Ride-hailing,Sedan,Hyundai,Fleet,Delhi
+CU00176,Corporate,Hatchback,Ola,Standard,Ahmedabad
+CU00177,Individual,Two-wheeler,MG,Gold,Ahmedabad
+CU00178,Ride-hailing,Two-wheeler,BYD,Standard,Ahmedabad
+CU00179,Individual,SUV,Hyundai,Fleet,Chennai
+CU00180,Individual,Two-wheeler,MG,Silver,Ahmedabad
+CU00181,Ride-hailing,Delivery Van,MG,Fleet,Hyderabad
+CU00182,Corporate,Sedan,Ather,Silver,Pune
+CU00183,Individual,Delivery Van,Mahindra,Gold,Chennai
+CU00184,Fleet,Sedan,MG,Silver,Hyderabad
+CU00185,Fleet,Sedan,Hyundai,Standard,Bengaluru
+CU00186,Ride-hailing,Two-wheeler,Other,Gold,Chennai
+CU00187,Fleet,Two-wheeler,MG,Fleet,Jaipur
+CU00188,Corporate,SUV,Tata,Gold,Pune
+CU00189,Corporate,Two-wheeler,Other,Standard,Mumbai
+CU00190,Corporate,SUV,MG,Standard,Ahmedabad
+CU00191,Ride-hailing,Delivery Van,Tata,Fleet,Delhi
+CU00192,Corporate,Delivery Van,Other,Silver,Mumbai
+CU00193,Ride-hailing,Hatchback,Ather,Standard,Bengaluru
+CU00194,Individual,Sedan,Other,Fleet,Bengaluru
+CU00195,Corporate,SUV,BYD,Fleet,Ahmedabad
+CU00196,Corporate,Delivery Van,Tata,Gold,Pune
+CU00197,Corporate,Hatchback,Ola,Gold,Hyderabad
+CU00198,Fleet,SUV,MG,Silver,Chennai
+CU00199,Corporate,Two-wheeler,Hyundai,Standard,Hyderabad
+CU00200,Ride-hailing,SUV,Hyundai,Standard,Ahmedabad
+CU00201,Corporate,Hatchback,Ather,Gold,Bengaluru
+CU00202,Fleet,SUV,Other,Silver,Delhi
+CU00203,Fleet,Sedan,MG,Gold,Pune
+CU00204,Individual,SUV,Hyundai,Fleet,Bengaluru
+CU00205,Fleet,Sedan,Hyundai,Fleet,Mumbai
+CU00206,Ride-hailing,SUV,Mahindra,Fleet,Hyderabad
+CU00207,Ride-hailing,Sedan,Mahindra,Gold,Jaipur
+CU00208,Fleet,SUV,Other,Fleet,Hyderabad
+CU00209,Ride-hailing,Delivery Van,Ola,Silver,Delhi
+CU00210,Fleet,SUV,Tata,Fleet,Chennai
+CU00211,Individual,Delivery Van,MG,Gold,Pune
+CU00212,Fleet,SUV,Other,Silver,Ahmedabad
+CU00213,Individual,Sedan,Other,Gold,Mumbai
+CU00214,Ride-hailing,Hatchback,Ola,Gold,Delhi
+CU00215,Ride-hailing,Hatchback,Ather,Silver,Mumbai
+CU00216,Corporate,Hatchback,Ather,Silver,Bengaluru
+CU00217,Individual,SUV,Other,Silver,Jaipur
+CU00218,Ride-hailing,Delivery Van,Tata,Standard,Mumbai
+CU00219,Corporate,Sedan,Hyundai,Fleet,Pune
+CU00220,Corporate,Sedan,BYD,Standard,Mumbai
+CU00221,Fleet,Two-wheeler,Other,Standard,Pune
+CU00222,Ride-hailing,Delivery Van,Tata,Silver,Bengaluru
+CU00223,Corporate,Two-wheeler,Tata,Gold,Delhi
+CU00224,Ride-hailing,Sedan,MG,Gold,Pune
+CU00225,Individual,Two-wheeler,Other,Standard,Ahmedabad
+CU00226,Corporate,SUV,Tata,Gold,Pune
+CU00227,Corporate,Sedan,MG,Gold,Bengaluru
+CU00228,Individual,SUV,Ather,Silver,Jaipur
+CU00229,Ride-hailing,Sedan,Hyundai,Standard,Jaipur
+CU00230,Individual,SUV,Mahindra,Standard,Delhi
+CU00231,Individual,SUV,BYD,Fleet,Jaipur
+CU00232,Corporate,Hatchback,Mahindra,Gold,Chennai
+CU00233,Individual,SUV,BYD,Standard,Chennai
+CU00234,Ride-hailing,Two-wheeler,Other,Fleet,Chennai
+CU00235,Fleet,Two-wheeler,Other,Gold,Hyderabad
+CU00236,Individual,Two-wheeler,MG,Fleet,Bengaluru
+CU00237,Corporate,SUV,MG,Standard,Chennai
+CU00238,Corporate,SUV,Other,Fleet,Bengaluru
+CU00239,Ride-hailing,SUV,Other,Standard,Chennai
+CU00240,Ride-hailing,SUV,Tata,Standard,Ahmedabad
+CU00241,Corporate,Delivery Van,Hyundai,Standard,Bengaluru
+CU00242,Ride-hailing,Hatchback,Hyundai,Standard,Delhi
+CU00243,Corporate,SUV,Ola,Standard,Bengaluru
+CU00244,Ride-hailing,SUV,Ather,Fleet,Pune
+CU00245,Fleet,Delivery Van,Ather,Fleet,Chennai
+CU00246,Corporate,Sedan,MG,Standard,Bengaluru
+CU00247,Ride-hailing,Delivery Van,Ola,Standard,Hyderabad
+CU00248,Corporate,Two-wheeler,Mahindra,Gold,Jaipur
+CU00249,Fleet,Hatchback,Hyundai,Standard,Jaipur
+CU00250,Fleet,Two-wheeler,MG,Gold,Chennai
+CU00251,Individual,Delivery Van,BYD,Gold,Bengaluru
+CU00252,Fleet,SUV,Mahindra,Standard,Delhi
+CU00253,Fleet,Sedan,Other,Standard,Chennai
+CU00254,Corporate,Two-wheeler,Hyundai,Standard,Pune
+CU00255,Corporate,Two-wheeler,Other,Fleet,Ahmedabad
+CU00256,Individual,Sedan,Ather,Standard,Jaipur
+CU00257,Ride-hailing,Delivery Van,Ather,Silver,Bengaluru
+CU00258,Fleet,Two-wheeler,Tata,Standard,Bengaluru
+CU00259,Corporate,Sedan,Hyundai,Gold,Delhi
+CU00260,Corporate,Delivery Van,BYD,Standard,Hyderabad
+CU00261,Fleet,Delivery Van,BYD,Silver,Hyderabad
+CU00262,Individual,Delivery Van,Hyundai,Silver,Bengaluru
+CU00263,Corporate,Delivery Van,Tata,Standard,Pune
+CU00264,Individual,Delivery Van,BYD,Silver,Ahmedabad
+CU00265,Individual,Two-wheeler,BYD,Gold,Jaipur
+CU00266,Fleet,Two-wheeler,BYD,Fleet,Pune
+CU00267,Individual,Sedan,Other,Fleet,Jaipur
+CU00268,Ride-hailing,Sedan,Ather,Silver,Chennai
+CU00269,Corporate,SUV,Ola,Silver,Chennai
+CU00270,Individual,SUV,Mahindra,Fleet,Pune
+CU00271,Corporate,Two-wheeler,Mahindra,Silver,Pune
+CU00272,Individual,SUV,Ola,Fleet,Delhi
+CU00273,Fleet,SUV,Ather,Silver,Bengaluru
+CU00274,Ride-hailing,Delivery Van,Other,Fleet,Hyderabad
+CU00275,Ride-hailing,Hatchback,MG,Fleet,Jaipur
+CU00276,Fleet,Sedan,Ather,Standard,Mumbai
+CU00277,Corporate,Two-wheeler,Other,Gold,Mumbai
+CU00278,Individual,Two-wheeler,Hyundai,Gold,Chennai
+CU00279,Ride-hailing,SUV,Tata,Fleet,Mumbai
+CU00280,Fleet,SUV,BYD,Standard,Ahmedabad
+CU00281,Ride-hailing,Delivery Van,BYD,Standard,Bengaluru
+CU00282,Individual,Two-wheeler,Ather,Gold,Chennai
+CU00283,Fleet,Sedan,Ola,Standard,Mumbai
+CU00284,Individual,Sedan,Ather,Fleet,Jaipur
+CU00285,Fleet,Delivery Van,Hyundai,Gold,Chennai
+CU00286,Fleet,Two-wheeler,BYD,Gold,Jaipur
+CU00287,Corporate,Two-wheeler,Tata,Gold,Chennai
+CU00288,Individual,Two-wheeler,BYD,Standard,Jaipur
+CU00289,Corporate,Delivery Van,Mahindra,Standard,Jaipur
+CU00290,Fleet,Delivery Van,Ola,Silver,Delhi
+CU00291,Individual,Delivery Van,MG,Silver,Mumbai
+CU00292,Ride-hailing,SUV,Ola,Silver,Ahmedabad
+CU00293,Fleet,Two-wheeler,Other,Standard,Bengaluru
+CU00294,Fleet,Delivery Van,Ather,Fleet,Ahmedabad
+CU00295,Corporate,Sedan,Other,Gold,Chennai
+CU00296,Corporate,Delivery Van,Other,Silver,Delhi
+CU00297,Corporate,Delivery Van,BYD,Silver,Hyderabad
+CU00298,Corporate,Sedan,Other,Gold,Jaipur
+CU00299,Corporate,Delivery Van,BYD,Gold,Pune
+CU00300,Ride-hailing,Two-wheeler,Ather,Silver,Hyderabad
+CU00301,Individual,SUV,MG,Gold,Jaipur
+CU00302,Corporate,Two-wheeler,Mahindra,Silver,Hyderabad
+CU00303,Corporate,Sedan,MG,Silver,Delhi
+CU00304,Individual,Delivery Van,Mahindra,Silver,Mumbai
+CU00305,Individual,Two-wheeler,Ather,Fleet,Pune
+CU00306,Fleet,Hatchback,Hyundai,Fleet,Jaipur
+CU00307,Ride-hailing,Sedan,BYD,Gold,Hyderabad
+CU00308,Individual,Hatchback,Mahindra,Standard,Bengaluru
+CU00309,Ride-hailing,Sedan,Tata,Fleet,Jaipur
+CU00310,Fleet,SUV,Tata,Standard,Hyderabad
+CU00311,Individual,SUV,BYD,Fleet,Jaipur
+CU00312,Fleet,Delivery Van,Other,Gold,Delhi
+CU00313,Individual,SUV,Hyundai,Fleet,Hyderabad
+CU00314,Fleet,Hatchback,Ather,Gold,Delhi
+CU00315,Fleet,Delivery Van,Ola,Fleet,Chennai
+CU00316,Individual,Two-wheeler,MG,Silver,Bengaluru
+CU00317,Ride-hailing,SUV,Mahindra,Standard,Hyderabad
+CU00318,Ride-hailing,Sedan,Other,Gold,Chennai
+CU00319,Corporate,Delivery Van,Tata,Gold,Chennai
+CU00320,Fleet,Hatchback,MG,Fleet,Hyderabad
+CU00321,Fleet,Two-wheeler,BYD,Standard,Hyderabad
+CU00322,Corporate,Delivery Van,Mahindra,Silver,Bengaluru
+CU00323,Ride-hailing,Sedan,Other,Gold,Ahmedabad
+CU00324,Ride-hailing,Delivery Van,Mahindra,Silver,Pune
+CU00325,Ride-hailing,Delivery Van,Ather,Standard,Pune
+CU00326,Individual,Delivery Van,Mahindra,Silver,Bengaluru
+CU00327,Corporate,Delivery Van,Other,Standard,Delhi
+CU00328,Ride-hailing,Hatchback,Other,Standard,Jaipur
+CU00329,Fleet,Delivery Van,Ola,Fleet,Mumbai
+CU00330,Ride-hailing,SUV,Tata,Fleet,Hyderabad
+CU00331,Individual,Sedan,MG,Standard,Ahmedabad
+CU00332,Corporate,Hatchback,Tata,Standard,Jaipur
+CU00333,Individual,SUV,Ola,Silver,Bengaluru
+CU00334,Ride-hailing,SUV,Ola,Fleet,Ahmedabad
+CU00335,Ride-hailing,Hatchback,Hyundai,Gold,Pune
+CU00336,Fleet,Delivery Van,Ola,Silver,Delhi
+CU00337,Individual,Hatchback,BYD,Fleet,Ahmedabad
+CU00338,Ride-hailing,Sedan,Mahindra,Fleet,Chennai
+CU00339,Fleet,SUV,Mahindra,Standard,Mumbai
+CU00340,Ride-hailing,Delivery Van,Tata,Silver,Delhi
+CU00341,Individual,Hatchback,Tata,Fleet,Mumbai
+CU00342,Fleet,Hatchback,Ola,Fleet,Delhi
+CU00343,Fleet,Hatchback,Hyundai,Gold,Delhi
+CU00344,Corporate,Delivery Van,Ather,Silver,Hyderabad
+CU00345,Fleet,Delivery Van,Mahindra,Fleet,Hyderabad
+CU00346,Corporate,Hatchback,Hyundai,Fleet,Jaipur
+CU00347,Individual,SUV,Ola,Gold,Ahmedabad
+CU00348,Ride-hailing,Sedan,BYD,Fleet,Bengaluru
+CU00349,Ride-hailing,Sedan,Mahindra,Gold,Bengaluru
+CU00350,Ride-hailing,Hatchback,Ola,Fleet,Bengaluru
+CU00351,Ride-hailing,Sedan,BYD,Silver,Chennai
+CU00352,Individual,Two-wheeler,Ather,Standard,Delhi
+CU00353,Individual,SUV,Ola,Standard,Pune
+CU00354,Fleet,Delivery Van,Mahindra,Fleet,Delhi
+CU00355,Corporate,SUV,Tata,Silver,Delhi
+CU00356,Individual,Two-wheeler,Mahindra,Silver,Ahmedabad
+CU00357,Fleet,Delivery Van,Ather,Gold,Ahmedabad
+CU00358,Ride-hailing,Delivery Van,Ather,Gold,Hyderabad
+CU00359,Corporate,Delivery Van,Other,Fleet,Pune
+CU00360,Ride-hailing,SUV,Mahindra,Gold,Chennai
+CU00361,Ride-hailing,Hatchback,Mahindra,Silver,Mumbai
+CU00362,Corporate,Delivery Van,Ola,Gold,Bengaluru
+CU00363,Fleet,SUV,Mahindra,Fleet,Delhi
+CU00364,Ride-hailing,Delivery Van,Ather,Gold,Jaipur
+CU00365,Ride-hailing,Two-wheeler,Hyundai,Gold,Bengaluru
+CU00366,Fleet,Delivery Van,Other,Silver,Mumbai
+CU00367,Individual,Hatchback,Tata,Standard,Ahmedabad
+CU00368,Fleet,Sedan,MG,Silver,Mumbai
+CU00369,Fleet,Delivery Van,Other,Gold,Mumbai
+CU00370,Ride-hailing,Two-wheeler,Tata,Standard,Ahmedabad
+CU00371,Individual,Hatchback,BYD,Gold,Mumbai
+CU00372,Ride-hailing,Sedan,MG,Standard,Bengaluru
+CU00373,Fleet,Sedan,BYD,Gold,Hyderabad
+CU00374,Ride-hailing,Hatchback,Ather,Fleet,Jaipur
+CU00375,Fleet,Sedan,BYD,Standard,Mumbai
+CU00376,Individual,Two-wheeler,Ola,Fleet,Jaipur
+CU00377,Individual,Hatchback,Hyundai,Standard,Jaipur
+CU00378,Ride-hailing,SUV,MG,Standard,Delhi
+CU00379,Fleet,Delivery Van,Other,Gold,Mumbai
+CU00380,Individual,SUV,Tata,Silver,Chennai
+CU00381,Individual,Sedan,Hyundai,Fleet,Pune
+CU00382,Corporate,Sedan,Mahindra,Fleet,Chennai
+CU00383,Ride-hailing,Sedan,MG,Gold,Mumbai
+CU00384,Individual,Two-wheeler,Mahindra,Standard,Chennai
+CU00385,Ride-hailing,SUV,Tata,Gold,Jaipur
+CU00386,Ride-hailing,Sedan,Ather,Fleet,Ahmedabad
+CU00387,Fleet,Delivery Van,Ola,Standard,Hyderabad
+CU00388,Fleet,Hatchback,MG,Gold,Bengaluru
+CU00389,Ride-hailing,Sedan,Ola,Gold,Chennai
+CU00390,Individual,Hatchback,Tata,Gold,Jaipur
+CU00391,Corporate,SUV,MG,Silver,Pune
+CU00392,Fleet,Two-wheeler,Other,Fleet,Pune
+CU00393,Individual,Hatchback,Ather,Standard,Chennai
+CU00394,Ride-hailing,Hatchback,BYD,Fleet,Ahmedabad
+CU00395,Individual,Delivery Van,Mahindra,Silver,Ahmedabad
+CU00396,Fleet,Sedan,BYD,Gold,Hyderabad
+CU00397,Ride-hailing,Sedan,MG,Silver,Ahmedabad
+CU00398,Corporate,Two-wheeler,BYD,Fleet,Pune
+CU00399,Corporate,SUV,Mahindra,Fleet,Delhi
+CU00400,Ride-hailing,Hatchback,Hyundai,Gold,Mumbai
+CU00401,Ride-hailing,SUV,Ola,Gold,Jaipur
+CU00402,Corporate,Two-wheeler,Hyundai,Gold,Chennai
+CU00403,Fleet,Two-wheeler,Ather,Silver,Ahmedabad
+CU00404,Corporate,SUV,Other,Silver,Chennai
+CU00405,Ride-hailing,SUV,Ola,Gold,Pune
+CU00406,Fleet,Delivery Van,Hyundai,Standard,Jaipur
+CU00407,Fleet,Two-wheeler,BYD,Standard,Ahmedabad
+CU00408,Ride-hailing,Sedan,BYD,Silver,Hyderabad
+CU00409,Fleet,Two-wheeler,Ola,Standard,Jaipur
+CU00410,Ride-hailing,Delivery Van,Ola,Fleet,Mumbai
+CU00411,Corporate,Delivery Van,MG,Standard,Delhi
+CU00412,Corporate,Sedan,Tata,Fleet,Chennai
+CU00413,Ride-hailing,Hatchback,Tata,Standard,Hyderabad
+CU00414,Fleet,Delivery Van,Mahindra,Fleet,Chennai
+CU00415,Ride-hailing,Two-wheeler,Hyundai,Gold,Mumbai
+CU00416,Ride-hailing,Hatchback,BYD,Fleet,Pune
+CU00417,Individual,Sedan,Ather,Gold,Chennai
+CU00418,Ride-hailing,Sedan,Other,Gold,Jaipur
+CU00419,Individual,Two-wheeler,Other,Gold,Pune
+CU00420,Corporate,Hatchback,MG,Standard,Chennai
+CU00421,Individual,Sedan,Mahindra,Silver,Bengaluru
+CU00422,Corporate,Delivery Van,Ola,Fleet,Delhi
+CU00423,Ride-hailing,Sedan,Hyundai,Fleet,Ahmedabad
+CU00424,Individual,Delivery Van,Mahindra,Fleet,Ahmedabad
+CU00425,Ride-hailing,Hatchback,Mahindra,Silver,Hyderabad
+CU00426,Individual,Delivery Van,MG,Silver,Chennai
+CU00427,Corporate,Sedan,Other,Standard,Hyderabad
+CU00428,Ride-hailing,Delivery Van,Ather,Fleet,Ahmedabad
+CU00429,Individual,SUV,Ather,Fleet,Bengaluru
+CU00430,Corporate,Delivery Van,MG,Silver,Chennai
+CU00431,Individual,Sedan,BYD,Standard,Bengaluru
+CU00432,Corporate,Sedan,Ola,Fleet,Bengaluru
+CU00433,Ride-hailing,Two-wheeler,Hyundai,Fleet,Bengaluru
+CU00434,Fleet,Two-wheeler,BYD,Silver,Bengaluru
+CU00435,Corporate,Two-wheeler,Tata,Gold,Mumbai
+CU00436,Ride-hailing,Sedan,Mahindra,Fleet,Jaipur
+CU00437,Ride-hailing,Two-wheeler,Ola,Fleet,Jaipur
+CU00438,Fleet,Hatchback,Tata,Silver,Hyderabad
+CU00439,Individual,SUV,Mahindra,Gold,Bengaluru
+CU00440,Ride-hailing,Delivery Van,Other,Standard,Pune
+CU00441,Corporate,Delivery Van,Ather,Standard,Jaipur
+CU00442,Fleet,Two-wheeler,MG,Silver,Hyderabad
+CU00443,Individual,Two-wheeler,BYD,Gold,Pune
+CU00444,Ride-hailing,Hatchback,Mahindra,Silver,Chennai
+CU00445,Ride-hailing,Sedan,Hyundai,Silver,Delhi
+CU00446,Individual,Delivery Van,Ather,Gold,Bengaluru
+CU00447,Corporate,SUV,BYD,Gold,Pune
+CU00448,Fleet,Two-wheeler,Tata,Gold,Bengaluru
+CU00449,Fleet,Sedan,Hyundai,Gold,Delhi
+CU00450,Ride-hailing,Two-wheeler,Hyundai,Gold,Ahmedabad
+CU00451,Ride-hailing,Two-wheeler,MG,Standard,Ahmedabad
+CU00452,Corporate,SUV,Other,Fleet,Chennai
+CU00453,Individual,Hatchback,Other,Gold,Pune
+CU00454,Ride-hailing,Sedan,Ola,Silver,Jaipur
+CU00455,Corporate,SUV,BYD,Gold,Bengaluru
+CU00456,Ride-hailing,SUV,Tata,Standard,Pune
+CU00457,Ride-hailing,Hatchback,MG,Silver,Jaipur
+CU00458,Ride-hailing,Hatchback,Ola,Silver,Bengaluru
+CU00459,Corporate,Sedan,BYD,Standard,Chennai
+CU00460,Corporate,Hatchback,Ather,Silver,Mumbai
+CU00461,Ride-hailing,SUV,Mahindra,Fleet,Pune
+CU00462,Individual,Hatchback,Mahindra,Fleet,Pune
+CU00463,Fleet,Delivery Van,Mahindra,Fleet,Mumbai
+CU00464,Individual,SUV,MG,Fleet,Bengaluru
+CU00465,Ride-hailing,Hatchback,Mahindra,Fleet,Pune
+CU00466,Individual,Hatchback,Ather,Gold,Hyderabad
+CU00467,Fleet,Two-wheeler,Hyundai,Silver,Pune
+CU00468,Individual,Delivery Van,Hyundai,Fleet,Chennai
+CU00469,Fleet,Sedan,Ola,Fleet,Delhi
+CU00470,Individual,Hatchback,Hyundai,Standard,Ahmedabad
+CU00471,Corporate,Two-wheeler,Ather,Silver,Delhi
+CU00472,Corporate,Hatchback,Mahindra,Gold,Mumbai
+CU00473,Corporate,Sedan,Mahindra,Fleet,Hyderabad
+CU00474,Individual,Sedan,Other,Fleet,Pune
+CU00475,Fleet,Two-wheeler,MG,Standard,Chennai
+CU00476,Corporate,Sedan,Ola,Fleet,Chennai
+CU00477,Fleet,Two-wheeler,MG,Standard,Pune
+CU00478,Individual,SUV,Mahindra,Standard,Mumbai
+CU00479,Ride-hailing,Delivery Van,BYD,Fleet,Ahmedabad
+CU00480,Ride-hailing,Hatchback,Hyundai,Gold,Pune
+CU00481,Corporate,Hatchback,Mahindra,Silver,Chennai
+CU00482,Ride-hailing,Delivery Van,MG,Gold,Ahmedabad
+CU00483,Fleet,Hatchback,Mahindra,Standard,Ahmedabad
+CU00484,Individual,Two-wheeler,Tata,Gold,Bengaluru
+CU00485,Individual,Hatchback,Hyundai,Standard,Bengaluru
+CU00486,Ride-hailing,SUV,BYD,Silver,Chennai
+CU00487,Fleet,SUV,MG,Standard,Chennai
+CU00488,Ride-hailing,SUV,MG,Gold,Pune
+CU00489,Ride-hailing,Two-wheeler,Ather,Standard,Jaipur
+CU00490,Fleet,SUV,Hyundai,Gold,Pune
+CU00491,Individual,Sedan,Tata,Standard,Mumbai
+CU00492,Fleet,Hatchback,Other,Gold,Ahmedabad
+CU00493,Fleet,Sedan,Tata,Fleet,Delhi
+CU00494,Corporate,Sedan,Ola,Gold,Hyderabad
+CU00495,Individual,Delivery Van,Ather,Standard,Mumbai
+CU00496,Fleet,Sedan,Tata,Fleet,Pune
+CU00497,Ride-hailing,SUV,BYD,Gold,Pune
+CU00498,Ride-hailing,Hatchback,Ather,Silver,Hyderabad
+CU00499,Corporate,Delivery Van,Mahindra,Fleet,Chennai
+CU00500,Ride-hailing,Sedan,Mahindra,Silver,Mumbai
+CU00501,Ride-hailing,Hatchback,Mahindra,Gold,Mumbai
+CU00502,Corporate,Hatchback,Ola,Gold,Pune
+CU00503,Fleet,Delivery Van,Mahindra,Fleet,Jaipur
+CU00504,Individual,Sedan,BYD,Standard,Mumbai
+CU00505,Fleet,Delivery Van,Ola,Gold,Jaipur
+CU00506,Individual,Delivery Van,MG,Silver,Ahmedabad
+CU00507,Individual,Delivery Van,Tata,Fleet,Bengaluru
+CU00508,Fleet,SUV,BYD,Gold,Ahmedabad
+CU00509,Corporate,SUV,Other,Gold,Delhi
+CU00510,Individual,Sedan,Hyundai,Standard,Bengaluru
+CU00511,Individual,Sedan,Other,Fleet,Chennai
+CU00512,Ride-hailing,Hatchback,Ather,Silver,Jaipur
+CU00513,Corporate,Two-wheeler,BYD,Standard,Pune
+CU00514,Fleet,SUV,Tata,Silver,Chennai
+CU00515,Fleet,Hatchback,Mahindra,Gold,Ahmedabad
+CU00516,Individual,SUV,BYD,Silver,Mumbai
+CU00517,Ride-hailing,Two-wheeler,Mahindra,Standard,Jaipur
+CU00518,Individual,Sedan,MG,Standard,Mumbai
+CU00519,Fleet,Sedan,Mahindra,Fleet,Chennai
+CU00520,Individual,Delivery Van,BYD,Standard,Mumbai
+CU00521,Individual,Sedan,Other,Silver,Pune
+CU00522,Corporate,Hatchback,Tata,Fleet,Mumbai
+CU00523,Fleet,Delivery Van,Ola,Fleet,Jaipur
+CU00524,Individual,Two-wheeler,Ola,Silver,Chennai
+CU00525,Fleet,Sedan,BYD,Gold,Jaipur
+CU00526,Fleet,Hatchback,Mahindra,Gold,Jaipur
+CU00527,Ride-hailing,Delivery Van,Other,Standard,Pune
+CU00528,Corporate,Two-wheeler,Hyundai,Fleet,Delhi
+CU00529,Fleet,Delivery Van,Tata,Fleet,Chennai
+CU00530,Ride-hailing,Delivery Van,Other,Gold,Chennai
+CU00531,Ride-hailing,SUV,Hyundai,Standard,Chennai
+CU00532,Fleet,Hatchback,BYD,Standard,Jaipur
+CU00533,Corporate,Delivery Van,Mahindra,Silver,Pune
+CU00534,Fleet,Sedan,BYD,Standard,Delhi
+CU00535,Ride-hailing,SUV,Hyundai,Silver,Delhi
+CU00536,Corporate,SUV,Tata,Gold,Bengaluru
+CU00537,Fleet,Two-wheeler,BYD,Silver,Jaipur
+CU00538,Individual,Hatchback,Tata,Silver,Delhi
+CU00539,Individual,Delivery Van,Other,Standard,Chennai
+CU00540,Fleet,Sedan,Ather,Silver,Chennai
+CU00541,Individual,Hatchback,Hyundai,Silver,Pune
+CU00542,Corporate,Hatchback,Ather,Fleet,Pune
+CU00543,Corporate,SUV,Ather,Silver,Bengaluru
+CU00544,Ride-hailing,Two-wheeler,Ather,Silver,Chennai
+CU00545,Fleet,Delivery Van,Hyundai,Fleet,Hyderabad
+CU00546,Corporate,Sedan,Hyundai,Standard,Ahmedabad
+CU00547,Individual,Sedan,Ather,Silver,Pune
+CU00548,Ride-hailing,Sedan,Ather,Standard,Delhi
+CU00549,Corporate,SUV,Hyundai,Standard,Chennai
+CU00550,Ride-hailing,Hatchback,BYD,Silver,Delhi
+CU00551,Individual,SUV,BYD,Standard,Mumbai
+CU00552,Individual,Two-wheeler,Other,Fleet,Bengaluru
+CU00553,Ride-hailing,Two-wheeler,Ola,Gold,Ahmedabad
+CU00554,Individual,Two-wheeler,Mahindra,Silver,Jaipur
+CU00555,Individual,Hatchback,BYD,Standard,Chennai
+CU00556,Corporate,Hatchback,MG,Gold,Bengaluru
+CU00557,Ride-hailing,Sedan,MG,Standard,Chennai
+CU00558,Ride-hailing,Hatchback,Ola,Silver,Ahmedabad
+CU00559,Fleet,Hatchback,MG,Gold,Delhi
+CU00560,Fleet,Two-wheeler,BYD,Gold,Hyderabad
+CU00561,Fleet,Hatchback,Tata,Fleet,Jaipur
+CU00562,Fleet,Hatchback,Ather,Standard,Ahmedabad
+CU00563,Individual,SUV,Other,Silver,Pune
+CU00564,Individual,Sedan,Hyundai,Gold,Pune
+CU00565,Ride-hailing,Hatchback,BYD,Fleet,Jaipur
+CU00566,Ride-hailing,SUV,MG,Fleet,Bengaluru
+CU00567,Corporate,Two-wheeler,Ather,Silver,Jaipur
+CU00568,Individual,SUV,Other,Fleet,Hyderabad
+CU00569,Fleet,SUV,Tata,Silver,Pune
+CU00570,Individual,SUV,Ola,Silver,Mumbai
+CU00571,Ride-hailing,Delivery Van,Ola,Fleet,Delhi
+CU00572,Ride-hailing,SUV,MG,Fleet,Mumbai
+CU00573,Fleet,Hatchback,Other,Silver,Bengaluru
+CU00574,Fleet,Sedan,Hyundai,Standard,Ahmedabad
+CU00575,Individual,Two-wheeler,Mahindra,Silver,Hyderabad
+CU00576,Corporate,Hatchback,MG,Fleet,Ahmedabad
+CU00577,Corporate,SUV,Other,Standard,Ahmedabad
+CU00578,Individual,Two-wheeler,Hyundai,Silver,Pune
+CU00579,Individual,Delivery Van,MG,Gold,Chennai
+CU00580,Ride-hailing,SUV,Ola,Fleet,Jaipur
+CU00581,Individual,Sedan,BYD,Fleet,Bengaluru
+CU00582,Ride-hailing,Hatchback,Ola,Gold,Delhi
+CU00583,Individual,Two-wheeler,BYD,Gold,Mumbai
+CU00584,Corporate,SUV,BYD,Gold,Jaipur
+CU00585,Individual,Sedan,Hyundai,Gold,Jaipur
+CU00586,Corporate,SUV,Ola,Standard,Delhi
+CU00587,Ride-hailing,Sedan,Ola,Fleet,Chennai
+CU00588,Individual,Delivery Van,Hyundai,Standard,Hyderabad
+CU00589,Ride-hailing,Sedan,Tata,Silver,Delhi
+CU00590,Fleet,Hatchback,Mahindra,Standard,Jaipur
+CU00591,Individual,SUV,Mahindra,Gold,Chennai
+CU00592,Ride-hailing,Delivery Van,Ola,Standard,Mumbai
+CU00593,Fleet,SUV,Other,Fleet,Bengaluru
+CU00594,Ride-hailing,Delivery Van,Ather,Gold,Bengaluru
+CU00595,Corporate,Hatchback,BYD,Standard,Ahmedabad
+CU00596,Individual,Sedan,Mahindra,Silver,Delhi
+CU00597,Fleet,SUV,Ola,Standard,Mumbai
+CU00598,Ride-hailing,Sedan,Hyundai,Standard,Delhi
+CU00599,Corporate,Delivery Van,BYD,Gold,Ahmedabad
+CU00600,Ride-hailing,SUV,Other,Gold,Delhi
+CU00601,Ride-hailing,SUV,Ola,Standard,Mumbai
+CU00602,Corporate,Delivery Van,BYD,Gold,Pune
+CU00603,Ride-hailing,Hatchback,Ather,Gold,Chennai
+CU00604,Corporate,SUV,BYD,Silver,Bengaluru
+CU00605,Fleet,Hatchback,Ola,Gold,Bengaluru
+CU00606,Individual,Two-wheeler,BYD,Gold,Ahmedabad
+CU00607,Ride-hailing,Two-wheeler,Tata,Silver,Chennai
+CU00608,Fleet,Delivery Van,Other,Gold,Hyderabad
+CU00609,Fleet,Delivery Van,Hyundai,Gold,Pune
+CU00610,Ride-hailing,Sedan,BYD,Silver,Chennai
+CU00611,Individual,Sedan,Ather,Silver,Hyderabad
+CU00612,Ride-hailing,SUV,Ather,Gold,Hyderabad
+CU00613,Ride-hailing,Hatchback,Other,Standard,Pune
+CU00614,Ride-hailing,Sedan,MG,Fleet,Hyderabad
+CU00615,Ride-hailing,Hatchback,Hyundai,Silver,Delhi
+CU00616,Corporate,Two-wheeler,Other,Silver,Chennai
+CU00617,Fleet,Hatchback,Other,Gold,Bengaluru
+CU00618,Corporate,Hatchback,Tata,Fleet,Hyderabad
+CU00619,Fleet,Sedan,Hyundai,Fleet,Pune
+CU00620,Fleet,Delivery Van,Ola,Fleet,Ahmedabad
+CU00621,Ride-hailing,Two-wheeler,Ola,Standard,Mumbai
+CU00622,Fleet,SUV,Tata,Gold,Delhi
+CU00623,Individual,Hatchback,Mahindra,Silver,Chennai
+CU00624,Corporate,Sedan,MG,Fleet,Hyderabad
+CU00625,Fleet,Hatchback,Tata,Gold,Hyderabad
+CU00626,Ride-hailing,Delivery Van,Ather,Fleet,Bengaluru
+CU00627,Corporate,Two-wheeler,Ather,Silver,Bengaluru
+CU00628,Ride-hailing,Hatchback,Mahindra,Silver,Bengaluru
+CU00629,Fleet,Hatchback,Hyundai,Standard,Chennai
+CU00630,Individual,Two-wheeler,BYD,Standard,Mumbai
+CU00631,Individual,Hatchback,Tata,Standard,Ahmedabad
+CU00632,Ride-hailing,Two-wheeler,MG,Gold,Jaipur
+CU00633,Fleet,Sedan,Tata,Gold,Ahmedabad
+CU00634,Individual,Delivery Van,BYD,Silver,Ahmedabad
+CU00635,Individual,Delivery Van,MG,Gold,Pune
+CU00636,Individual,Two-wheeler,Mahindra,Silver,Hyderabad
+CU00637,Fleet,SUV,Ola,Gold,Bengaluru
+CU00638,Individual,Delivery Van,Other,Silver,Jaipur
+CU00639,Corporate,Sedan,Tata,Standard,Pune
+CU00640,Individual,Delivery Van,Other,Silver,Pune
+CU00641,Individual,Hatchback,BYD,Silver,Jaipur
+CU00642,Corporate,SUV,Other,Standard,Pune
+CU00643,Fleet,Hatchback,BYD,Gold,Chennai
+CU00644,Ride-hailing,Hatchback,MG,Standard,Mumbai
+CU00645,Fleet,Sedan,Ather,Gold,Jaipur
+CU00646,Corporate,Hatchback,Ather,Gold,Bengaluru
+CU00647,Individual,Two-wheeler,Ola,Fleet,Hyderabad
+CU00648,Ride-hailing,Two-wheeler,Ola,Silver,Pune
+CU00649,Fleet,Hatchback,Hyundai,Standard,Ahmedabad
+CU00650,Ride-hailing,Delivery Van,Other,Silver,Ahmedabad
+CU00651,Corporate,Delivery Van,Tata,Silver,Jaipur
+CU00652,Ride-hailing,Hatchback,Ola,Fleet,Mumbai
+CU00653,Individual,SUV,Ather,Standard,Delhi
+CU00654,Corporate,Delivery Van,MG,Fleet,Delhi
+CU00655,Ride-hailing,SUV,Ola,Silver,Mumbai
+CU00656,Individual,Sedan,Other,Fleet,Bengaluru
+CU00657,Individual,Two-wheeler,Ather,Silver,Chennai
+CU00658,Corporate,Hatchback,Mahindra,Fleet,Ahmedabad
+CU00659,Fleet,Hatchback,Other,Fleet,Jaipur
+CU00660,Individual,Two-wheeler,Other,Gold,Pune
+CU00661,Ride-hailing,Hatchback,MG,Fleet,Ahmedabad
+CU00662,Individual,Delivery Van,Tata,Standard,Hyderabad
+CU00663,Fleet,Two-wheeler,Ather,Gold,Mumbai
+CU00664,Fleet,Two-wheeler,Ather,Fleet,Chennai
+CU00665,Ride-hailing,Hatchback,MG,Silver,Mumbai
+CU00666,Corporate,SUV,BYD,Gold,Pune
+CU00667,Individual,Sedan,Other,Silver,Ahmedabad
+CU00668,Individual,SUV,Mahindra,Silver,Pune
+CU00669,Ride-hailing,Sedan,Other,Silver,Chennai
+CU00670,Individual,Two-wheeler,Tata,Standard,Jaipur
+CU00671,Ride-hailing,Delivery Van,Hyundai,Fleet,Mumbai
+CU00672,Individual,Delivery Van,Ola,Fleet,Bengaluru
+CU00673,Fleet,Sedan,MG,Fleet,Chennai
+CU00674,Ride-hailing,Two-wheeler,Mahindra,Gold,Ahmedabad
+CU00675,Corporate,SUV,Other,Silver,Bengaluru
+CU00676,Ride-hailing,Delivery Van,BYD,Gold,Delhi
+CU00677,Fleet,Sedan,BYD,Gold,Bengaluru
+CU00678,Fleet,Delivery Van,Ather,Standard,Chennai
+CU00679,Ride-hailing,Delivery Van,Ola,Gold,Ahmedabad
+CU00680,Individual,Delivery Van,MG,Standard,Ahmedabad
+CU00681,Fleet,Hatchback,Tata,Silver,Hyderabad
+CU00682,Fleet,SUV,BYD,Silver,Mumbai
+CU00683,Corporate,Sedan,Tata,Gold,Jaipur
+CU00684,Individual,Delivery Van,Mahindra,Fleet,Delhi
+CU00685,Corporate,Hatchback,Ola,Fleet,Ahmedabad
+CU00686,Corporate,Delivery Van,Tata,Standard,Hyderabad
+CU00687,Fleet,Delivery Van,Other,Silver,Chennai
+CU00688,Fleet,Sedan,BYD,Fleet,Bengaluru
+CU00689,Individual,Sedan,Hyundai,Standard,Ahmedabad
+CU00690,Individual,Two-wheeler,BYD,Gold,Bengaluru
+CU00691,Fleet,Delivery Van,BYD,Standard,Chennai
+CU00692,Ride-hailing,Sedan,Tata,Silver,Chennai
+CU00693,Individual,Delivery Van,BYD,Fleet,Chennai
+CU00694,Individual,SUV,Mahindra,Silver,Pune
+CU00695,Fleet,Two-wheeler,Ola,Standard,Chennai
+CU00696,Fleet,Sedan,Ather,Gold,Chennai
+CU00697,Corporate,Sedan,Other,Standard,Pune
+CU00698,Corporate,Two-wheeler,Mahindra,Silver,Mumbai
+CU00699,Corporate,Two-wheeler,MG,Fleet,Hyderabad
+CU00700,Corporate,Hatchback,Ather,Fleet,Jaipur
+CU00701,Individual,SUV,Mahindra,Gold,Pune
+CU00702,Individual,Sedan,Tata,Standard,Delhi
+CU00703,Fleet,Two-wheeler,MG,Silver,Ahmedabad
+CU00704,Individual,Sedan,Tata,Fleet,Chennai
+CU00705,Individual,Hatchback,MG,Standard,Bengaluru
+CU00706,Corporate,Delivery Van,MG,Silver,Hyderabad
+CU00707,Ride-hailing,Two-wheeler,Other,Fleet,Ahmedabad
+CU00708,Corporate,Hatchback,Ola,Standard,Mumbai
+CU00709,Individual,Delivery Van,Tata,Standard,Chennai
+CU00710,Individual,SUV,BYD,Standard,Hyderabad
+CU00711,Ride-hailing,Two-wheeler,Ola,Standard,Jaipur
+CU00712,Fleet,Delivery Van,Mahindra,Silver,Ahmedabad
+CU00713,Corporate,Sedan,BYD,Gold,Mumbai
+CU00714,Fleet,Hatchback,Tata,Standard,Ahmedabad
+CU00715,Individual,SUV,Mahindra,Gold,Delhi
+CU00716,Ride-hailing,Delivery Van,Hyundai,Silver,Bengaluru
+CU00717,Fleet,Delivery Van,BYD,Silver,Pune
+CU00718,Fleet,Delivery Van,Tata,Fleet,Pune
+CU00719,Corporate,Hatchback,BYD,Standard,Delhi
+CU00720,Ride-hailing,SUV,Ather,Silver,Delhi
+CU00721,Individual,SUV,MG,Silver,Chennai
+CU00722,Ride-hailing,Two-wheeler,Ather,Gold,Bengaluru
+CU00723,Corporate,SUV,Ola,Silver,Mumbai
+CU00724,Corporate,Sedan,Mahindra,Fleet,Hyderabad
+CU00725,Corporate,Sedan,Ather,Fleet,Jaipur
+CU00726,Ride-hailing,SUV,BYD,Fleet,Pune
+CU00727,Fleet,Delivery Van,MG,Gold,Bengaluru
+CU00728,Fleet,SUV,MG,Standard,Mumbai
+CU00729,Individual,Delivery Van,Ola,Silver,Mumbai
+CU00730,Corporate,Delivery Van,Other,Silver,Chennai
+CU00731,Ride-hailing,Sedan,BYD,Silver,Jaipur
+CU00732,Individual,Two-wheeler,Ather,Standard,Delhi
+CU00733,Fleet,Delivery Van,Hyundai,Fleet,Bengaluru
+CU00734,Fleet,Delivery Van,Hyundai,Fleet,Chennai
+CU00735,Individual,Sedan,Other,Silver,Pune
+CU00736,Corporate,SUV,Mahindra,Standard,Delhi
+CU00737,Corporate,Two-wheeler,Other,Fleet,Mumbai
+CU00738,Individual,SUV,MG,Gold,Hyderabad
+CU00739,Fleet,Two-wheeler,Ola,Gold,Pune
+CU00740,Corporate,Two-wheeler,Mahindra,Fleet,Chennai
+CU00741,Corporate,Two-wheeler,Other,Standard,Bengaluru
+CU00742,Ride-hailing,Sedan,Mahindra,Standard,Hyderabad
+CU00743,Fleet,Sedan,Hyundai,Silver,Chennai
+CU00744,Individual,Sedan,Ola,Gold,Pune
+CU00745,Ride-hailing,Two-wheeler,Other,Silver,Bengaluru
+CU00746,Ride-hailing,Hatchback,Mahindra,Standard,Bengaluru
+CU00747,Fleet,Sedan,Tata,Silver,Mumbai
+CU00748,Fleet,SUV,Hyundai,Fleet,Mumbai
+CU00749,Corporate,Hatchback,Mahindra,Fleet,Jaipur
+CU00750,Ride-hailing,Sedan,Mahindra,Fleet,Bengaluru
+CU00751,Fleet,Delivery Van,BYD,Silver,Chennai
+CU00752,Ride-hailing,Delivery Van,MG,Silver,Ahmedabad
+CU00753,Ride-hailing,Sedan,MG,Standard,Delhi
+CU00754,Ride-hailing,Sedan,MG,Silver,Jaipur
+CU00755,Individual,Delivery Van,MG,Standard,Jaipur
+CU00756,Fleet,Delivery Van,Tata,Fleet,Ahmedabad
+CU00757,Corporate,Hatchback,Ola,Silver,Jaipur
+CU00758,Ride-hailing,SUV,MG,Fleet,Bengaluru
+CU00759,Corporate,Two-wheeler,Mahindra,Standard,Hyderabad
+CU00760,Ride-hailing,SUV,Mahindra,Standard,Mumbai
+CU00761,Individual,Delivery Van,Tata,Fleet,Delhi
+CU00762,Corporate,Two-wheeler,Ather,Standard,Bengaluru
+CU00763,Ride-hailing,Delivery Van,BYD,Gold,Ahmedabad
+CU00764,Corporate,Delivery Van,BYD,Fleet,Delhi
+CU00765,Ride-hailing,Delivery Van,Other,Silver,Chennai
+CU00766,Ride-hailing,SUV,BYD,Gold,Ahmedabad
+CU00767,Fleet,Hatchback,Mahindra,Fleet,Bengaluru
+CU00768,Individual,Sedan,Ola,Gold,Mumbai
+CU00769,Fleet,Two-wheeler,Tata,Standard,Bengaluru
+CU00770,Ride-hailing,Delivery Van,Ola,Standard,Pune
+CU00771,Corporate,Sedan,Ather,Standard,Mumbai
+CU00772,Ride-hailing,Two-wheeler,BYD,Standard,Bengaluru
+CU00773,Ride-hailing,Two-wheeler,Tata,Silver,Hyderabad
+CU00774,Fleet,Hatchback,Mahindra,Silver,Mumbai
+CU00775,Corporate,Sedan,Tata,Silver,Pune
+CU00776,Corporate,Two-wheeler,Ather,Fleet,Ahmedabad
+CU00777,Fleet,Delivery Van,Tata,Standard,Pune
+CU00778,Corporate,Delivery Van,Ather,Gold,Hyderabad
+CU00779,Fleet,Delivery Van,Mahindra,Fleet,Ahmedabad
+CU00780,Individual,SUV,Hyundai,Fleet,Pune
+CU00781,Individual,Delivery Van,BYD,Gold,Pune
+CU00782,Corporate,Delivery Van,BYD,Fleet,Ahmedabad
+CU00783,Ride-hailing,Sedan,Ather,Fleet,Jaipur
+CU00784,Individual,Two-wheeler,MG,Gold,Pune
+CU00785,Ride-hailing,Sedan,Mahindra,Gold,Ahmedabad
+CU00786,Corporate,Delivery Van,Tata,Gold,Delhi
+CU00787,Corporate,Hatchback,Ola,Gold,Pune
+CU00788,Fleet,Two-wheeler,Ather,Gold,Delhi
+CU00789,Corporate,Sedan,Mahindra,Fleet,Delhi
+CU00790,Fleet,Sedan,BYD,Silver,Delhi
+CU00791,Fleet,Sedan,Ather,Silver,Pune
+CU00792,Individual,Hatchback,Other,Standard,Mumbai
+CU00793,Ride-hailing,SUV,Ather,Fleet,Hyderabad
+CU00794,Ride-hailing,Sedan,BYD,Fleet,Delhi
+CU00795,Fleet,Hatchback,Ola,Fleet,Mumbai
+CU00796,Corporate,Two-wheeler,Hyundai,Fleet,Pune
+CU00797,Ride-hailing,SUV,Tata,Standard,Delhi
+CU00798,Ride-hailing,Delivery Van,MG,Gold,Chennai
+CU00799,Corporate,Sedan,BYD,Silver,Hyderabad
+CU00800,Ride-hailing,Delivery Van,Ather,Gold,Bengaluru
+CU00801,Ride-hailing,Two-wheeler,Mahindra,Fleet,Chennai
+CU00802,Corporate,Two-wheeler,BYD,Fleet,Bengaluru
+CU00803,Fleet,Delivery Van,Mahindra,Standard,Hyderabad
+CU00804,Fleet,Delivery Van,Ola,Fleet,Delhi
+CU00805,Fleet,Sedan,Other,Standard,Bengaluru
+CU00806,Ride-hailing,Two-wheeler,Hyundai,Gold,Jaipur
+CU00807,Corporate,SUV,Tata,Fleet,Pune
+CU00808,Fleet,Hatchback,Mahindra,Gold,Jaipur
+CU00809,Individual,Two-wheeler,Ather,Gold,Chennai
+CU00810,Corporate,Delivery Van,BYD,Gold,Mumbai
+CU00811,Ride-hailing,Hatchback,Ather,Silver,Bengaluru
+CU00812,Corporate,SUV,Ather,Fleet,Jaipur
+CU00813,Individual,Two-wheeler,BYD,Fleet,Bengaluru
+CU00814,Fleet,SUV,Ola,Fleet,Pune
+CU00815,Individual,Sedan,Ather,Silver,Chennai
+CU00816,Corporate,SUV,BYD,Fleet,Hyderabad
+CU00817,Ride-hailing,SUV,Other,Fleet,Bengaluru
+CU00818,Fleet,Hatchback,Hyundai,Silver,Hyderabad
+CU00819,Individual,Sedan,Hyundai,Fleet,Pune
+CU00820,Individual,Hatchback,Other,Standard,Mumbai
+CU00821,Ride-hailing,Delivery Van,MG,Standard,Hyderabad
+CU00822,Fleet,Hatchback,Ola,Gold,Delhi
+CU00823,Fleet,SUV,Other,Silver,Bengaluru
+CU00824,Fleet,Hatchback,Tata,Gold,Chennai
+CU00825,Ride-hailing,Two-wheeler,BYD,Fleet,Bengaluru
+CU00826,Fleet,Delivery Van,Other,Fleet,Hyderabad
+CU00827,Corporate,Two-wheeler,Mahindra,Standard,Jaipur
+CU00828,Corporate,SUV,Ola,Gold,Bengaluru
+CU00829,Corporate,Hatchback,Tata,Silver,Chennai
+CU00830,Corporate,Two-wheeler,Tata,Fleet,Jaipur
+CU00831,Corporate,Hatchback,Ola,Gold,Delhi
+CU00832,Individual,Delivery Van,Ather,Silver,Ahmedabad
+CU00833,Ride-hailing,Two-wheeler,Mahindra,Silver,Ahmedabad
+CU00834,Ride-hailing,Sedan,BYD,Standard,Ahmedabad
+CU00835,Fleet,Delivery Van,BYD,Gold,Hyderabad
+CU00836,Ride-hailing,Sedan,MG,Silver,Bengaluru
+CU00837,Corporate,Hatchback,Other,Fleet,Hyderabad
+CU00838,Ride-hailing,Sedan,Ather,Standard,Bengaluru
+CU00839,Individual,Delivery Van,Tata,Silver,Pune
+CU00840,Corporate,SUV,Hyundai,Fleet,Mumbai
+CU00841,Fleet,Hatchback,Hyundai,Standard,Jaipur
+CU00842,Fleet,SUV,Ola,Gold,Jaipur
+CU00843,Corporate,Two-wheeler,Tata,Gold,Pune
+CU00844,Fleet,Hatchback,BYD,Fleet,Pune
+CU00845,Ride-hailing,Sedan,Mahindra,Gold,Ahmedabad
+CU00846,Individual,Hatchback,Mahindra,Fleet,Jaipur
+CU00847,Fleet,Hatchback,Mahindra,Fleet,Pune
+CU00848,Fleet,Two-wheeler,Ola,Gold,Chennai
+CU00849,Fleet,Hatchback,MG,Gold,Jaipur
+CU00850,Corporate,Sedan,Ather,Standard,Delhi
+CU00851,Individual,Sedan,Ola,Gold,Mumbai
+CU00852,Fleet,SUV,MG,Fleet,Delhi
+CU00853,Individual,Hatchback,Other,Silver,Chennai
+CU00854,Individual,Sedan,Hyundai,Fleet,Pune
+CU00855,Corporate,Hatchback,Tata,Gold,Bengaluru
+CU00856,Individual,Sedan,Other,Silver,Chennai
+CU00857,Corporate,Two-wheeler,Mahindra,Standard,Ahmedabad
+CU00858,Corporate,Sedan,BYD,Standard,Jaipur
+CU00859,Ride-hailing,Delivery Van,BYD,Fleet,Delhi
+CU00860,Fleet,Delivery Van,Ather,Gold,Jaipur
+CU00861,Corporate,Delivery Van,Hyundai,Standard,Bengaluru
+CU00862,Ride-hailing,SUV,BYD,Gold,Jaipur
+CU00863,Individual,Delivery Van,Ola,Silver,Mumbai
+CU00864,Corporate,Delivery Van,Mahindra,Gold,Pune
+CU00865,Ride-hailing,Sedan,Other,Silver,Hyderabad
+CU00866,Corporate,Two-wheeler,Ather,Standard,Pune
+CU00867,Individual,Hatchback,Hyundai,Silver,Mumbai
+CU00868,Fleet,Hatchback,Other,Silver,Pune
+CU00869,Individual,Delivery Van,Ola,Fleet,Hyderabad
+CU00870,Individual,SUV,Mahindra,Standard,Mumbai
+CU00871,Fleet,Two-wheeler,MG,Fleet,Mumbai
+CU00872,Corporate,Delivery Van,Ola,Gold,Mumbai
+CU00873,Corporate,Delivery Van,Tata,Standard,Hyderabad
+CU00874,Individual,Sedan,MG,Standard,Delhi
+CU00875,Ride-hailing,Sedan,Mahindra,Silver,Bengaluru
+CU00876,Ride-hailing,Hatchback,Ather,Fleet,Ahmedabad
+CU00877,Individual,Sedan,Hyundai,Fleet,Chennai
+CU00878,Fleet,Delivery Van,Other,Gold,Chennai
+CU00879,Corporate,SUV,Ola,Fleet,Chennai
+CU00880,Fleet,Delivery Van,Mahindra,Fleet,Hyderabad
+CU00881,Corporate,Two-wheeler,Other,Fleet,Mumbai
+CU00882,Individual,SUV,Tata,Silver,Hyderabad
+CU00883,Individual,SUV,Mahindra,Silver,Chennai
+CU00884,Individual,SUV,Hyundai,Standard,Mumbai
+CU00885,Ride-hailing,SUV,Hyundai,Silver,Hyderabad
+CU00886,Corporate,Delivery Van,Mahindra,Silver,Hyderabad
+CU00887,Corporate,Hatchback,Ola,Silver,Pune
+CU00888,Corporate,Two-wheeler,Hyundai,Fleet,Pune
+CU00889,Corporate,Hatchback,Ola,Standard,Mumbai
+CU00890,Corporate,SUV,Ola,Fleet,Pune
+CU00891,Fleet,Delivery Van,Tata,Fleet,Mumbai
+CU00892,Corporate,Delivery Van,Tata,Gold,Bengaluru
+CU00893,Corporate,Delivery Van,Mahindra,Silver,Mumbai
+CU00894,Ride-hailing,Two-wheeler,MG,Silver,Ahmedabad
+CU00895,Corporate,Two-wheeler,Hyundai,Silver,Chennai
+CU00896,Individual,Two-wheeler,Tata,Fleet,Hyderabad
+CU00897,Individual,Two-wheeler,Ola,Silver,Bengaluru
+CU00898,Ride-hailing,Delivery Van,Mahindra,Fleet,Ahmedabad
+CU00899,Fleet,Delivery Van,Mahindra,Silver,Pune
+CU00900,Corporate,Two-wheeler,Ather,Standard,Pune
+CU00901,Ride-hailing,Two-wheeler,Ather,Gold,Delhi
+CU00902,Corporate,SUV,Tata,Gold,Bengaluru
+CU00903,Corporate,Delivery Van,Other,Silver,Jaipur
+CU00904,Individual,Sedan,Mahindra,Gold,Bengaluru
+CU00905,Individual,Hatchback,Tata,Silver,Bengaluru
+CU00906,Corporate,Hatchback,Ather,Standard,Hyderabad
+CU00907,Ride-hailing,Two-wheeler,Tata,Gold,Delhi
+CU00908,Fleet,Sedan,BYD,Fleet,Bengaluru
+CU00909,Individual,Two-wheeler,Tata,Gold,Bengaluru
+CU00910,Individual,SUV,Mahindra,Gold,Mumbai
+CU00911,Ride-hailing,Hatchback,MG,Fleet,Hyderabad
+CU00912,Corporate,Hatchback,Tata,Gold,Ahmedabad
+CU00913,Fleet,Two-wheeler,MG,Gold,Jaipur
+CU00914,Individual,Sedan,Mahindra,Fleet,Mumbai
+CU00915,Individual,Sedan,BYD,Gold,Jaipur
+CU00916,Ride-hailing,Sedan,Tata,Gold,Chennai
+CU00917,Corporate,SUV,Mahindra,Gold,Mumbai
+CU00918,Corporate,Two-wheeler,Tata,Gold,Delhi
+CU00919,Fleet,SUV,Ola,Silver,Pune
+CU00920,Ride-hailing,Delivery Van,Mahindra,Fleet,Delhi
+CU00921,Fleet,Two-wheeler,BYD,Gold,Jaipur
+CU00922,Fleet,Sedan,Hyundai,Silver,Bengaluru
+CU00923,Corporate,Delivery Van,Hyundai,Fleet,Bengaluru
+CU00924,Fleet,SUV,MG,Standard,Bengaluru
+CU00925,Corporate,Sedan,Tata,Gold,Ahmedabad
+CU00926,Ride-hailing,SUV,Other,Gold,Bengaluru
+CU00927,Fleet,Hatchback,Hyundai,Silver,Mumbai
+CU00928,Corporate,Delivery Van,Mahindra,Silver,Delhi
+CU00929,Individual,SUV,MG,Fleet,Bengaluru
+CU00930,Ride-hailing,SUV,Hyundai,Fleet,Jaipur
+CU00931,Ride-hailing,Sedan,Hyundai,Silver,Delhi
+CU00932,Individual,Two-wheeler,Tata,Gold,Ahmedabad
+CU00933,Fleet,Sedan,Mahindra,Standard,Bengaluru
+CU00934,Ride-hailing,Delivery Van,Other,Gold,Jaipur
+CU00935,Fleet,Two-wheeler,Ola,Standard,Ahmedabad
+CU00936,Corporate,Two-wheeler,Tata,Standard,Jaipur
+CU00937,Ride-hailing,Hatchback,Mahindra,Fleet,Mumbai
+CU00938,Ride-hailing,Delivery Van,Tata,Silver,Hyderabad
+CU00939,Ride-hailing,Two-wheeler,BYD,Gold,Jaipur
+CU00940,Fleet,Two-wheeler,BYD,Standard,Bengaluru
+CU00941,Ride-hailing,Two-wheeler,MG,Standard,Bengaluru
+CU00942,Fleet,Two-wheeler,Ola,Gold,Jaipur
+CU00943,Individual,Sedan,Other,Silver,Jaipur
+CU00944,Individual,SUV,Ather,Silver,Pune
+CU00945,Individual,Hatchback,Other,Gold,Pune
+CU00946,Ride-hailing,Delivery Van,Hyundai,Fleet,Ahmedabad
+CU00947,Individual,Sedan,Ather,Silver,Bengaluru
+CU00948,Fleet,Sedan,Tata,Fleet,Hyderabad
+CU00949,Corporate,Two-wheeler,BYD,Silver,Pune
+CU00950,Fleet,Sedan,Tata,Gold,Mumbai
+CU00951,Ride-hailing,Two-wheeler,Other,Standard,Jaipur
+CU00952,Fleet,Sedan,Other,Fleet,Ahmedabad
+CU00953,Ride-hailing,Hatchback,Tata,Silver,Hyderabad
+CU00954,Fleet,Hatchback,Hyundai,Silver,Mumbai
+CU00955,Corporate,Hatchback,Hyundai,Standard,Hyderabad
+CU00956,Corporate,Hatchback,Tata,Standard,Ahmedabad
+CU00957,Fleet,Sedan,BYD,Silver,Jaipur
+CU00958,Corporate,Hatchback,MG,Gold,Chennai
+CU00959,Corporate,Two-wheeler,MG,Fleet,Pune
+CU00960,Corporate,Two-wheeler,Hyundai,Standard,Hyderabad
+CU00961,Corporate,Delivery Van,Ola,Silver,Delhi
+CU00962,Individual,Hatchback,MG,Fleet,Hyderabad
+CU00963,Ride-hailing,Delivery Van,Ather,Gold,Chennai
+CU00964,Fleet,Delivery Van,Other,Fleet,Jaipur
+CU00965,Fleet,Delivery Van,Mahindra,Gold,Delhi
+CU00966,Individual,Hatchback,Tata,Fleet,Pune
+CU00967,Fleet,Delivery Van,Ola,Fleet,Mumbai
+CU00968,Corporate,SUV,Mahindra,Standard,Delhi
+CU00969,Corporate,SUV,MG,Gold,Hyderabad
+CU00970,Corporate,Hatchback,MG,Gold,Chennai
+CU00971,Ride-hailing,Delivery Van,Tata,Silver,Delhi
+CU00972,Corporate,SUV,Other,Fleet,Mumbai
+CU00973,Fleet,Two-wheeler,Hyundai,Fleet,Chennai
+CU00974,Ride-hailing,Two-wheeler,Tata,Gold,Chennai
+CU00975,Individual,Sedan,Ather,Gold,Pune
+CU00976,Fleet,SUV,Tata,Gold,Ahmedabad
+CU00977,Fleet,Delivery Van,Ola,Silver,Pune
+CU00978,Corporate,SUV,Tata,Gold,Ahmedabad
+CU00979,Individual,Two-wheeler,Mahindra,Gold,Jaipur
+CU00980,Corporate,Sedan,BYD,Silver,Pune
+CU00981,Corporate,Hatchback,Mahindra,Standard,Jaipur
+CU00982,Individual,Two-wheeler,Hyundai,Silver,Chennai
+CU00983,Ride-hailing,Delivery Van,BYD,Gold,Bengaluru
+CU00984,Individual,Delivery Van,Hyundai,Silver,Mumbai
+CU00985,Ride-hailing,Two-wheeler,MG,Standard,Hyderabad
+CU00986,Individual,Delivery Van,MG,Gold,Jaipur
+CU00987,Individual,Hatchback,BYD,Standard,Hyderabad
+CU00988,Fleet,SUV,Mahindra,Silver,Hyderabad
+CU00989,Corporate,Delivery Van,Ather,Fleet,Pune
+CU00990,Corporate,Sedan,Hyundai,Gold,Pune
+CU00991,Individual,Delivery Van,MG,Silver,Chennai
+CU00992,Corporate,SUV,Hyundai,Gold,Delhi
+CU00993,Fleet,Hatchback,BYD,Gold,Jaipur
+CU00994,Individual,Sedan,Tata,Fleet,Mumbai
+CU00995,Individual,Two-wheeler,Tata,Standard,Ahmedabad
+CU00996,Ride-hailing,Sedan,Other,Gold,Hyderabad
+CU00997,Corporate,Sedan,MG,Fleet,Bengaluru
+CU00998,Individual,Two-wheeler,MG,Fleet,Hyderabad
+CU00999,Ride-hailing,Two-wheeler,Mahindra,Silver,Bengaluru
+CU01000,Corporate,SUV,Ola,Silver,Chennai
+CU01001,Corporate,Two-wheeler,Other,Standard,Pune
+CU01002,Ride-hailing,Hatchback,Ather,Fleet,Jaipur
+CU01003,Fleet,SUV,Ather,Silver,Pune
+CU01004,Ride-hailing,Hatchback,Ather,Standard,Hyderabad
+CU01005,Ride-hailing,Two-wheeler,Ola,Silver,Delhi
+CU01006,Fleet,Two-wheeler,Ola,Standard,Chennai
+CU01007,Fleet,Delivery Van,Ola,Fleet,Chennai
+CU01008,Fleet,Sedan,MG,Fleet,Pune
+CU01009,Ride-hailing,SUV,MG,Fleet,Bengaluru
+CU01010,Corporate,Two-wheeler,MG,Standard,Ahmedabad
+CU01011,Corporate,Two-wheeler,Tata,Standard,Delhi
+CU01012,Fleet,Delivery Van,Tata,Silver,Bengaluru
+CU01013,Ride-hailing,Delivery Van,BYD,Fleet,Jaipur
+CU01014,Fleet,Sedan,Ather,Gold,Hyderabad
+CU01015,Ride-hailing,SUV,MG,Standard,Ahmedabad
+CU01016,Fleet,SUV,Tata,Gold,Mumbai
+CU01017,Individual,Delivery Van,Ather,Standard,Hyderabad
+CU01018,Individual,Sedan,Ola,Fleet,Chennai
+CU01019,Ride-hailing,Two-wheeler,Ola,Fleet,Delhi
+CU01020,Fleet,Two-wheeler,Hyundai,Silver,Ahmedabad
+CU01021,Corporate,Two-wheeler,Hyundai,Gold,Bengaluru
+CU01022,Fleet,Hatchback,MG,Standard,Bengaluru
+CU01023,Ride-hailing,Two-wheeler,Hyundai,Standard,Bengaluru
+CU01024,Ride-hailing,Two-wheeler,Ola,Silver,Jaipur
+CU01025,Ride-hailing,Delivery Van,Other,Fleet,Chennai
+CU01026,Fleet,Sedan,Ola,Standard,Jaipur
+CU01027,Fleet,Delivery Van,BYD,Fleet,Chennai
+CU01028,Individual,Hatchback,Other,Gold,Pune
+CU01029,Ride-hailing,Hatchback,Hyundai,Gold,Jaipur
+CU01030,Individual,Delivery Van,MG,Silver,Jaipur
+CU01031,Individual,Delivery Van,BYD,Standard,Chennai
+CU01032,Individual,Two-wheeler,Other,Fleet,Chennai
+CU01033,Ride-hailing,SUV,BYD,Gold,Bengaluru
+CU01034,Individual,Delivery Van,BYD,Gold,Mumbai
+CU01035,Ride-hailing,Delivery Van,Hyundai,Standard,Hyderabad
+CU01036,Individual,SUV,Other,Standard,Bengaluru
+CU01037,Individual,SUV,BYD,Silver,Hyderabad
+CU01038,Corporate,SUV,Tata,Standard,Bengaluru
+CU01039,Fleet,Two-wheeler,Ather,Silver,Hyderabad
+CU01040,Fleet,Two-wheeler,Hyundai,Standard,Chennai
+CU01041,Individual,Sedan,Hyundai,Fleet,Ahmedabad
+CU01042,Ride-hailing,Sedan,Other,Silver,Delhi
+CU01043,Corporate,Hatchback,BYD,Standard,Mumbai
+CU01044,Fleet,Two-wheeler,Ola,Fleet,Hyderabad
+CU01045,Ride-hailing,Delivery Van,Mahindra,Fleet,Ahmedabad
+CU01046,Ride-hailing,SUV,Hyundai,Fleet,Mumbai
+CU01047,Corporate,Two-wheeler,Ola,Gold,Mumbai
+CU01048,Individual,Delivery Van,Ather,Fleet,Hyderabad
+CU01049,Corporate,SUV,BYD,Standard,Hyderabad
+CU01050,Ride-hailing,Two-wheeler,Mahindra,Silver,Chennai
+CU01051,Fleet,SUV,Tata,Standard,Pune
+CU01052,Individual,Two-wheeler,MG,Standard,Jaipur
+CU01053,Corporate,Sedan,BYD,Gold,Delhi
+CU01054,Individual,Hatchback,MG,Standard,Delhi
+CU01055,Individual,Hatchback,MG,Silver,Ahmedabad
+CU01056,Fleet,Hatchback,Hyundai,Gold,Hyderabad
+CU01057,Ride-hailing,Hatchback,Other,Gold,Ahmedabad
+CU01058,Corporate,SUV,Hyundai,Standard,Hyderabad
+CU01059,Individual,Two-wheeler,Ola,Gold,Mumbai
+CU01060,Corporate,SUV,Hyundai,Fleet,Pune
+CU01061,Ride-hailing,Sedan,Ola,Silver,Jaipur
+CU01062,Individual,Sedan,Ola,Silver,Pune
+CU01063,Ride-hailing,SUV,MG,Standard,Pune
+CU01064,Individual,Delivery Van,BYD,Fleet,Mumbai
+CU01065,Ride-hailing,Sedan,Tata,Standard,Ahmedabad
+CU01066,Corporate,Sedan,Ather,Fleet,Mumbai
+CU01067,Ride-hailing,Two-wheeler,Ola,Fleet,Pune
+CU01068,Fleet,Hatchback,Ola,Fleet,Pune
+CU01069,Corporate,SUV,BYD,Fleet,Mumbai
+CU01070,Individual,SUV,Ather,Standard,Jaipur
+CU01071,Corporate,Sedan,Hyundai,Standard,Ahmedabad
+CU01072,Fleet,SUV,Ola,Standard,Chennai
+CU01073,Ride-hailing,Hatchback,Other,Silver,Bengaluru
+CU01074,Individual,Sedan,Tata,Silver,Jaipur
+CU01075,Ride-hailing,Hatchback,BYD,Fleet,Jaipur
+CU01076,Individual,Hatchback,Ather,Standard,Chennai
+CU01077,Individual,Two-wheeler,MG,Silver,Jaipur
+CU01078,Fleet,Delivery Van,Mahindra,Standard,Mumbai
+CU01079,Fleet,Two-wheeler,Tata,Fleet,Mumbai
+CU01080,Fleet,Sedan,Tata,Silver,Mumbai
+CU01081,Corporate,Hatchback,Other,Silver,Pune
+CU01082,Individual,Hatchback,Other,Silver,Pune
+CU01083,Fleet,Two-wheeler,Ather,Fleet,Chennai
+CU01084,Individual,Delivery Van,Hyundai,Gold,Delhi
+CU01085,Individual,Delivery Van,Hyundai,Gold,Pune
+CU01086,Individual,SUV,Hyundai,Fleet,Bengaluru
+CU01087,Corporate,Delivery Van,Hyundai,Fleet,Delhi
+CU01088,Individual,Sedan,MG,Fleet,Bengaluru
+CU01089,Individual,Two-wheeler,MG,Standard,Mumbai
+CU01090,Fleet,Hatchback,BYD,Fleet,Jaipur
+CU01091,Fleet,Sedan,Hyundai,Gold,Jaipur
+CU01092,Ride-hailing,Sedan,Hyundai,Standard,Bengaluru
+CU01093,Ride-hailing,Delivery Van,MG,Gold,Chennai
+CU01094,Ride-hailing,Hatchback,Mahindra,Silver,Pune
+CU01095,Individual,Delivery Van,Ather,Silver,Jaipur
+CU01096,Fleet,SUV,Tata,Silver,Pune
+CU01097,Fleet,Two-wheeler,Other,Silver,Bengaluru
+CU01098,Individual,Hatchback,Ather,Gold,Delhi
+CU01099,Ride-hailing,SUV,Ather,Fleet,Mumbai
+CU01100,Individual,Hatchback,Hyundai,Silver,Mumbai
+CU01101,Ride-hailing,Delivery Van,MG,Standard,Delhi
+CU01102,Ride-hailing,Delivery Van,Ather,Fleet,Delhi
+CU01103,Corporate,Sedan,MG,Gold,Delhi
+CU01104,Individual,Sedan,Ola,Silver,Ahmedabad
+CU01105,Fleet,Hatchback,Other,Fleet,Mumbai
+CU01106,Ride-hailing,Sedan,Mahindra,Fleet,Bengaluru
+CU01107,Ride-hailing,SUV,Hyundai,Fleet,Delhi
+CU01108,Corporate,SUV,Mahindra,Gold,Bengaluru
+CU01109,Individual,Delivery Van,Tata,Gold,Bengaluru
+CU01110,Individual,Two-wheeler,Other,Fleet,Bengaluru
+CU01111,Corporate,Sedan,BYD,Silver,Bengaluru
+CU01112,Fleet,Hatchback,Ola,Fleet,Delhi
+CU01113,Ride-hailing,Two-wheeler,BYD,Standard,Ahmedabad
+CU01114,Fleet,Sedan,Ather,Fleet,Delhi
+CU01115,Fleet,Delivery Van,Tata,Fleet,Mumbai
+CU01116,Individual,Two-wheeler,Tata,Fleet,Ahmedabad
+CU01117,Ride-hailing,Hatchback,Other,Fleet,Delhi
+CU01118,Individual,Delivery Van,Tata,Fleet,Delhi
+CU01119,Fleet,SUV,BYD,Silver,Pune
+CU01120,Individual,Two-wheeler,BYD,Silver,Jaipur
+CU01121,Individual,Two-wheeler,Other,Silver,Ahmedabad
+CU01122,Fleet,SUV,Other,Standard,Pune
+CU01123,Ride-hailing,SUV,Tata,Gold,Ahmedabad
+CU01124,Corporate,Delivery Van,Mahindra,Standard,Chennai
+CU01125,Individual,Delivery Van,Ather,Standard,Pune
+CU01126,Ride-hailing,SUV,Other,Standard,Chennai
+CU01127,Corporate,Sedan,MG,Silver,Bengaluru
+CU01128,Corporate,Sedan,MG,Fleet,Delhi
+CU01129,Fleet,SUV,Ather,Gold,Ahmedabad
+CU01130,Corporate,Hatchback,MG,Gold,Chennai
+CU01131,Ride-hailing,Two-wheeler,MG,Fleet,Hyderabad
+CU01132,Ride-hailing,Delivery Van,Ather,Standard,Delhi
+CU01133,Ride-hailing,Hatchback,MG,Fleet,Bengaluru
+CU01134,Corporate,Hatchback,MG,Silver,Hyderabad
+CU01135,Individual,Sedan,Other,Silver,Delhi
+CU01136,Individual,SUV,Ola,Silver,Jaipur
+CU01137,Corporate,Two-wheeler,Other,Standard,Hyderabad
+CU01138,Fleet,Hatchback,Tata,Silver,Chennai
+CU01139,Ride-hailing,Delivery Van,Ather,Gold,Jaipur
+CU01140,Ride-hailing,Two-wheeler,BYD,Silver,Hyderabad
+CU01141,Fleet,SUV,Mahindra,Fleet,Chennai
+CU01142,Corporate,Hatchback,Hyundai,Gold,Hyderabad
+CU01143,Ride-hailing,Sedan,Hyundai,Gold,Bengaluru
+CU01144,Fleet,Sedan,Hyundai,Silver,Pune
+CU01145,Individual,SUV,Hyundai,Fleet,Hyderabad
+CU01146,Corporate,Sedan,Mahindra,Standard,Chennai
+CU01147,Corporate,Sedan,Ather,Fleet,Bengaluru
+CU01148,Corporate,Hatchback,Tata,Fleet,Jaipur
+CU01149,Fleet,Two-wheeler,Ather,Silver,Mumbai
+CU01150,Corporate,SUV,Other,Gold,Bengaluru
+CU01151,Ride-hailing,SUV,MG,Fleet,Mumbai
+CU01152,Fleet,Delivery Van,MG,Gold,Mumbai
+CU01153,Ride-hailing,Delivery Van,Mahindra,Fleet,Chennai
+CU01154,Individual,SUV,Tata,Silver,Delhi
+CU01155,Corporate,Sedan,Tata,Standard,Jaipur
+CU01156,Individual,Delivery Van,Ola,Silver,Jaipur
+CU01157,Corporate,Delivery Van,Tata,Gold,Ahmedabad
+CU01158,Fleet,Two-wheeler,Ather,Fleet,Chennai
+CU01159,Individual,SUV,Ather,Gold,Hyderabad
+CU01160,Ride-hailing,Delivery Van,MG,Silver,Jaipur
+CU01161,Ride-hailing,Two-wheeler,BYD,Silver,Ahmedabad
+CU01162,Ride-hailing,Sedan,MG,Silver,Delhi
+CU01163,Corporate,Two-wheeler,Ather,Standard,Ahmedabad
+CU01164,Individual,Hatchback,Ola,Gold,Ahmedabad
+CU01165,Fleet,Delivery Van,Other,Silver,Delhi
+CU01166,Fleet,Two-wheeler,BYD,Fleet,Mumbai
+CU01167,Corporate,Delivery Van,BYD,Fleet,Jaipur
+CU01168,Fleet,Hatchback,Tata,Silver,Hyderabad
+CU01169,Corporate,Two-wheeler,MG,Gold,Ahmedabad
+CU01170,Fleet,Two-wheeler,Mahindra,Standard,Pune
+CU01171,Corporate,Two-wheeler,MG,Gold,Jaipur
+CU01172,Ride-hailing,SUV,Other,Standard,Chennai
+CU01173,Individual,SUV,Hyundai,Standard,Bengaluru
+CU01174,Corporate,Two-wheeler,Hyundai,Gold,Bengaluru
+CU01175,Individual,SUV,Ather,Fleet,Chennai
+CU01176,Individual,SUV,BYD,Standard,Delhi
+CU01177,Fleet,Hatchback,Hyundai,Gold,Chennai
+CU01178,Corporate,SUV,Ather,Standard,Chennai
+CU01179,Fleet,Hatchback,Hyundai,Gold,Chennai
+CU01180,Ride-hailing,Two-wheeler,Ather,Silver,Pune
+CU01181,Fleet,Sedan,Mahindra,Silver,Pune
+CU01182,Ride-hailing,Two-wheeler,MG,Standard,Bengaluru
+CU01183,Individual,Two-wheeler,Ather,Gold,Chennai
+CU01184,Fleet,Two-wheeler,Ather,Silver,Hyderabad
+CU01185,Individual,Hatchback,Mahindra,Silver,Bengaluru
+CU01186,Fleet,SUV,Hyundai,Silver,Bengaluru
+CU01187,Individual,Two-wheeler,MG,Standard,Mumbai
+CU01188,Ride-hailing,Two-wheeler,Tata,Silver,Pune
+CU01189,Individual,Delivery Van,Tata,Fleet,Pune
+CU01190,Corporate,Hatchback,MG,Gold,Mumbai
+CU01191,Individual,Hatchback,Mahindra,Silver,Bengaluru
+CU01192,Corporate,Hatchback,MG,Silver,Hyderabad
+CU01193,Corporate,SUV,Hyundai,Silver,Pune
+CU01194,Individual,Delivery Van,Tata,Silver,Delhi
+CU01195,Corporate,Sedan,Tata,Standard,Delhi
+CU01196,Ride-hailing,SUV,Hyundai,Fleet,Pune
+CU01197,Fleet,SUV,Ola,Fleet,Delhi
+CU01198,Fleet,Two-wheeler,MG,Gold,Pune
+CU01199,Ride-hailing,Hatchback,Hyundai,Fleet,Chennai
+CU01200,Corporate,Delivery Van,Tata,Standard,Chennai
+CU01201,Ride-hailing,Hatchback,Ola,Gold,Jaipur
+CU01202,Corporate,Two-wheeler,Mahindra,Fleet,Hyderabad
+CU01203,Ride-hailing,Sedan,MG,Fleet,Chennai
+CU01204,Fleet,Hatchback,Other,Standard,Ahmedabad
+CU01205,Ride-hailing,Delivery Van,MG,Standard,Bengaluru
+CU01206,Ride-hailing,Two-wheeler,MG,Silver,Pune
+CU01207,Corporate,Sedan,Ather,Silver,Ahmedabad
+CU01208,Individual,Sedan,Ola,Fleet,Hyderabad
+CU01209,Corporate,Two-wheeler,Ather,Fleet,Ahmedabad
+CU01210,Ride-hailing,Delivery Van,BYD,Silver,Jaipur
+CU01211,Individual,Hatchback,BYD,Fleet,Jaipur
+CU01212,Fleet,Sedan,Tata,Standard,Mumbai
+CU01213,Individual,Two-wheeler,Tata,Silver,Ahmedabad
+CU01214,Corporate,Sedan,BYD,Standard,Pune
+CU01215,Ride-hailing,Two-wheeler,Mahindra,Gold,Jaipur
+CU01216,Ride-hailing,Delivery Van,BYD,Gold,Mumbai
+CU01217,Individual,Two-wheeler,MG,Fleet,Jaipur
+CU01218,Corporate,Two-wheeler,Other,Fleet,Mumbai
+CU01219,Individual,Sedan,BYD,Silver,Jaipur
+CU01220,Ride-hailing,Sedan,BYD,Fleet,Jaipur
+CU01221,Individual,Delivery Van,Other,Fleet,Jaipur
+CU01222,Fleet,Delivery Van,Tata,Fleet,Hyderabad
+CU01223,Ride-hailing,Delivery Van,Ola,Gold,Hyderabad
+CU01224,Corporate,Hatchback,Tata,Standard,Bengaluru
+CU01225,Corporate,SUV,Tata,Gold,Ahmedabad
+CU01226,Individual,Two-wheeler,Ather,Gold,Ahmedabad
+CU01227,Corporate,Hatchback,Mahindra,Silver,Delhi
+CU01228,Corporate,Delivery Van,MG,Standard,Hyderabad
+CU01229,Individual,SUV,Hyundai,Standard,Chennai
+CU01230,Individual,Two-wheeler,Ola,Fleet,Hyderabad
+CU01231,Individual,Two-wheeler,Tata,Gold,Ahmedabad
+CU01232,Ride-hailing,SUV,MG,Fleet,Pune
+CU01233,Fleet,SUV,Other,Gold,Bengaluru
+CU01234,Corporate,SUV,Ola,Silver,Jaipur
+CU01235,Individual,Delivery Van,Mahindra,Gold,Hyderabad
+CU01236,Individual,SUV,Ola,Silver,Pune
+CU01237,Individual,Delivery Van,Ather,Gold,Pune
+CU01238,Ride-hailing,Two-wheeler,Mahindra,Gold,Pune
+CU01239,Corporate,Delivery Van,BYD,Fleet,Chennai
+CU01240,Fleet,Two-wheeler,Ola,Gold,Jaipur
+CU01241,Fleet,Hatchback,Hyundai,Fleet,Delhi
+CU01242,Ride-hailing,SUV,Ola,Standard,Delhi
+CU01243,Corporate,Two-wheeler,Hyundai,Silver,Bengaluru
+CU01244,Corporate,Two-wheeler,Ola,Gold,Pune
+CU01245,Fleet,Two-wheeler,BYD,Gold,Bengaluru
+CU01246,Corporate,Delivery Van,Mahindra,Fleet,Delhi
+CU01247,Individual,Sedan,Mahindra,Standard,Delhi
+CU01248,Corporate,Two-wheeler,Other,Fleet,Ahmedabad
+CU01249,Individual,Sedan,Hyundai,Gold,Bengaluru
+CU01250,Individual,SUV,BYD,Silver,Mumbai
+CU01251,Ride-hailing,Hatchback,Tata,Standard,Chennai
+CU01252,Corporate,Hatchback,Ola,Gold,Pune
+CU01253,Ride-hailing,Sedan,Mahindra,Standard,Pune
+CU01254,Corporate,Two-wheeler,MG,Silver,Pune
+CU01255,Corporate,SUV,Ola,Silver,Ahmedabad
+CU01256,Fleet,Sedan,MG,Silver,Delhi
+CU01257,Corporate,Two-wheeler,Ola,Gold,Mumbai
+CU01258,Ride-hailing,Delivery Van,Ather,Standard,Chennai
+CU01259,Ride-hailing,Two-wheeler,Mahindra,Gold,Bengaluru
+CU01260,Corporate,Two-wheeler,Ather,Gold,Mumbai
+CU01261,Individual,Hatchback,Mahindra,Gold,Ahmedabad
+CU01262,Corporate,SUV,MG,Silver,Jaipur
+CU01263,Ride-hailing,Hatchback,Ola,Gold,Hyderabad
+CU01264,Individual,Sedan,BYD,Silver,Bengaluru
+CU01265,Ride-hailing,SUV,Ola,Standard,Hyderabad
+CU01266,Individual,Two-wheeler,Other,Fleet,Chennai
+CU01267,Ride-hailing,Hatchback,Hyundai,Gold,Pune
+CU01268,Corporate,Two-wheeler,Ather,Fleet,Mumbai
+CU01269,Individual,Sedan,Other,Silver,Mumbai
+CU01270,Ride-hailing,Sedan,BYD,Gold,Pune
+CU01271,Individual,Sedan,Mahindra,Silver,Ahmedabad
+CU01272,Corporate,Two-wheeler,Other,Silver,Hyderabad
+CU01273,Fleet,Delivery Van,Ather,Gold,Delhi
+CU01274,Individual,Two-wheeler,Ather,Silver,Ahmedabad
+CU01275,Ride-hailing,Delivery Van,Mahindra,Standard,Mumbai
+CU01276,Fleet,Hatchback,Other,Silver,Hyderabad
+CU01277,Fleet,Hatchback,Ola,Fleet,Hyderabad
+CU01278,Fleet,Hatchback,Ather,Silver,Pune
+CU01279,Individual,Delivery Van,Ola,Fleet,Jaipur
+CU01280,Individual,Sedan,Mahindra,Silver,Hyderabad
+CU01281,Corporate,Two-wheeler,Ola,Silver,Ahmedabad
+CU01282,Fleet,Delivery Van,Mahindra,Gold,Delhi
+CU01283,Ride-hailing,Sedan,Ola,Silver,Mumbai
+CU01284,Corporate,SUV,Mahindra,Fleet,Delhi
+CU01285,Corporate,Delivery Van,Other,Standard,Mumbai
+CU01286,Ride-hailing,Sedan,Ather,Fleet,Delhi
+CU01287,Ride-hailing,Two-wheeler,BYD,Standard,Pune
+CU01288,Individual,Hatchback,Ather,Silver,Jaipur
+CU01289,Corporate,Delivery Van,Tata,Standard,Hyderabad
+CU01290,Ride-hailing,SUV,Ola,Gold,Bengaluru
+CU01291,Individual,Delivery Van,Hyundai,Gold,Bengaluru
+CU01292,Ride-hailing,SUV,Other,Silver,Pune
+CU01293,Corporate,Delivery Van,Ola,Silver,Hyderabad
+CU01294,Individual,SUV,Tata,Silver,Jaipur
+CU01295,Corporate,SUV,Ola,Gold,Hyderabad
+CU01296,Corporate,Delivery Van,Ather,Fleet,Bengaluru
+CU01297,Corporate,Two-wheeler,Hyundai,Fleet,Mumbai
+CU01298,Fleet,Sedan,Tata,Silver,Bengaluru
+CU01299,Individual,Two-wheeler,BYD,Silver,Jaipur
+CU01300,Ride-hailing,Hatchback,Other,Standard,Jaipur
+CU01301,Corporate,Delivery Van,Other,Fleet,Jaipur
+CU01302,Individual,Sedan,MG,Gold,Pune
+CU01303,Fleet,SUV,Hyundai,Silver,Hyderabad
+CU01304,Fleet,Delivery Van,Tata,Silver,Ahmedabad
+CU01305,Individual,Sedan,Other,Standard,Chennai
+CU01306,Individual,SUV,MG,Fleet,Chennai
+CU01307,Individual,SUV,Hyundai,Standard,Pune
+CU01308,Ride-hailing,Two-wheeler,Other,Gold,Mumbai
+CU01309,Corporate,Hatchback,Other,Gold,Bengaluru
+CU01310,Fleet,Hatchback,BYD,Gold,Mumbai
+CU01311,Individual,Delivery Van,Ola,Standard,Ahmedabad
+CU01312,Corporate,Sedan,Mahindra,Fleet,Pune
+CU01313,Individual,Sedan,Hyundai,Fleet,Ahmedabad
+CU01314,Corporate,Sedan,MG,Gold,Jaipur
+CU01315,Ride-hailing,SUV,Hyundai,Gold,Pune
+CU01316,Corporate,Delivery Van,Mahindra,Fleet,Jaipur
+CU01317,Ride-hailing,Two-wheeler,BYD,Fleet,Pune
+CU01318,Ride-hailing,SUV,Hyundai,Fleet,Ahmedabad
+CU01319,Individual,Hatchback,Ather,Fleet,Delhi
+CU01320,Fleet,Two-wheeler,MG,Gold,Jaipur
+CU01321,Ride-hailing,Hatchback,Other,Gold,Bengaluru
+CU01322,Fleet,SUV,Mahindra,Fleet,Hyderabad
+CU01323,Individual,Delivery Van,MG,Standard,Pune
+CU01324,Ride-hailing,Two-wheeler,MG,Fleet,Hyderabad
+CU01325,Corporate,SUV,MG,Standard,Pune
+CU01326,Ride-hailing,Sedan,Hyundai,Fleet,Mumbai
+CU01327,Individual,Two-wheeler,BYD,Gold,Jaipur
+CU01328,Ride-hailing,Delivery Van,BYD,Gold,Bengaluru
+CU01329,Fleet,Sedan,MG,Gold,Pune
+CU01330,Ride-hailing,Delivery Van,Tata,Standard,Ahmedabad
+CU01331,Individual,Hatchback,Hyundai,Fleet,Jaipur
+CU01332,Ride-hailing,Delivery Van,Other,Gold,Chennai
+CU01333,Ride-hailing,SUV,MG,Silver,Bengaluru
+CU01334,Individual,Sedan,MG,Standard,Delhi
+CU01335,Individual,Sedan,Other,Silver,Delhi
+CU01336,Ride-hailing,Delivery Van,Mahindra,Standard,Hyderabad
+CU01337,Ride-hailing,Sedan,Other,Fleet,Mumbai
+CU01338,Individual,Sedan,Hyundai,Fleet,Jaipur
+CU01339,Ride-hailing,Hatchback,Other,Silver,Delhi
+CU01340,Corporate,Delivery Van,Ola,Standard,Chennai
+CU01341,Individual,Hatchback,Ola,Fleet,Jaipur
+CU01342,Corporate,Hatchback,Other,Fleet,Jaipur
+CU01343,Ride-hailing,Sedan,Tata,Standard,Ahmedabad
+CU01344,Corporate,Delivery Van,MG,Gold,Ahmedabad
+CU01345,Ride-hailing,Hatchback,Other,Gold,Jaipur
+CU01346,Ride-hailing,Hatchback,Hyundai,Gold,Delhi
+CU01347,Ride-hailing,SUV,Other,Silver,Delhi
+CU01348,Corporate,Delivery Van,Other,Silver,Hyderabad
+CU01349,Ride-hailing,Two-wheeler,Ather,Fleet,Bengaluru
+CU01350,Fleet,SUV,MG,Fleet,Bengaluru
+CU01351,Fleet,Sedan,Hyundai,Fleet,Pune
+CU01352,Ride-hailing,Two-wheeler,BYD,Silver,Delhi
+CU01353,Individual,Hatchback,Ather,Gold,Chennai
+CU01354,Fleet,Sedan,Tata,Standard,Chennai
+CU01355,Ride-hailing,Hatchback,Mahindra,Standard,Delhi
+CU01356,Ride-hailing,SUV,Ather,Gold,Mumbai
+CU01357,Corporate,Sedan,MG,Standard,Jaipur
+CU01358,Ride-hailing,Hatchback,MG,Standard,Mumbai
+CU01359,Individual,Sedan,MG,Silver,Chennai
+CU01360,Fleet,SUV,Other,Fleet,Pune
+CU01361,Fleet,SUV,Ather,Silver,Pune
+CU01362,Fleet,Two-wheeler,Ola,Standard,Delhi
+CU01363,Ride-hailing,SUV,BYD,Silver,Pune
+CU01364,Corporate,SUV,Ola,Gold,Delhi
+CU01365,Fleet,Delivery Van,Ola,Silver,Bengaluru
+CU01366,Ride-hailing,Two-wheeler,Ola,Fleet,Chennai
+CU01367,Individual,Two-wheeler,Hyundai,Standard,Pune
+CU01368,Individual,SUV,Ather,Fleet,Bengaluru
+CU01369,Ride-hailing,Hatchback,Ola,Standard,Bengaluru
+CU01370,Individual,Delivery Van,BYD,Fleet,Ahmedabad
+CU01371,Corporate,SUV,Ather,Standard,Hyderabad
+CU01372,Fleet,Two-wheeler,Other,Silver,Jaipur
+CU01373,Corporate,Two-wheeler,Mahindra,Gold,Pune
+CU01374,Individual,Delivery Van,Ather,Fleet,Bengaluru
+CU01375,Corporate,Sedan,MG,Gold,Chennai
+CU01376,Fleet,Hatchback,Tata,Gold,Delhi
+CU01377,Corporate,Two-wheeler,MG,Standard,Chennai
+CU01378,Corporate,Delivery Van,Ather,Standard,Mumbai
+CU01379,Individual,Two-wheeler,BYD,Standard,Jaipur
+CU01380,Corporate,Sedan,Mahindra,Gold,Hyderabad
+CU01381,Corporate,Delivery Van,Hyundai,Fleet,Delhi
+CU01382,Individual,SUV,Mahindra,Gold,Jaipur
+CU01383,Individual,Sedan,Ola,Fleet,Pune
+CU01384,Individual,Hatchback,Ola,Silver,Jaipur
+CU01385,Fleet,Two-wheeler,MG,Gold,Ahmedabad
+CU01386,Ride-hailing,SUV,Other,Fleet,Jaipur
+CU01387,Ride-hailing,Two-wheeler,Hyundai,Silver,Bengaluru
+CU01388,Ride-hailing,Two-wheeler,Hyundai,Standard,Delhi
+CU01389,Ride-hailing,Two-wheeler,Tata,Silver,Chennai
+CU01390,Individual,Delivery Van,Ola,Standard,Pune
+CU01391,Corporate,Delivery Van,BYD,Standard,Bengaluru
+CU01392,Individual,SUV,BYD,Gold,Hyderabad
+CU01393,Corporate,Two-wheeler,Tata,Silver,Bengaluru
+CU01394,Ride-hailing,Hatchback,BYD,Gold,Delhi
+CU01395,Fleet,Two-wheeler,Tata,Standard,Chennai
+CU01396,Individual,Hatchback,Ola,Fleet,Hyderabad
+CU01397,Ride-hailing,SUV,Ola,Fleet,Bengaluru
+CU01398,Fleet,Delivery Van,Other,Fleet,Jaipur
+CU01399,Fleet,SUV,MG,Fleet,Ahmedabad
+CU01400,Fleet,Two-wheeler,Ather,Standard,Jaipur
+CU01401,Corporate,Hatchback,Hyundai,Standard,Hyderabad
+CU01402,Individual,Delivery Van,MG,Silver,Mumbai
+CU01403,Fleet,Two-wheeler,Tata,Standard,Bengaluru
+CU01404,Individual,SUV,Mahindra,Silver,Jaipur
+CU01405,Individual,Delivery Van,Ather,Fleet,Mumbai
+CU01406,Ride-hailing,Hatchback,Ather,Fleet,Bengaluru
+CU01407,Ride-hailing,Hatchback,Ather,Fleet,Hyderabad
+CU01408,Individual,Hatchback,MG,Silver,Hyderabad
+CU01409,Fleet,Sedan,BYD,Standard,Bengaluru
+CU01410,Corporate,Two-wheeler,Hyundai,Standard,Chennai
+CU01411,Fleet,Hatchback,Tata,Gold,Ahmedabad
+CU01412,Individual,SUV,Hyundai,Fleet,Chennai
+CU01413,Corporate,Two-wheeler,MG,Standard,Delhi
+CU01414,Fleet,Delivery Van,Mahindra,Fleet,Ahmedabad
+CU01415,Individual,SUV,Tata,Gold,Jaipur
+CU01416,Ride-hailing,Hatchback,Other,Standard,Ahmedabad
+CU01417,Fleet,Hatchback,BYD,Standard,Delhi
+CU01418,Fleet,SUV,Ola,Fleet,Pune
+CU01419,Fleet,Sedan,Ather,Silver,Delhi
+CU01420,Ride-hailing,Delivery Van,Other,Standard,Mumbai
+CU01421,Ride-hailing,Delivery Van,BYD,Silver,Mumbai
+CU01422,Individual,Two-wheeler,BYD,Gold,Ahmedabad
+CU01423,Corporate,Sedan,BYD,Standard,Bengaluru
+CU01424,Individual,SUV,MG,Fleet,Pune
+CU01425,Fleet,Delivery Van,BYD,Fleet,Delhi
+CU01426,Corporate,SUV,BYD,Fleet,Hyderabad
+CU01427,Fleet,SUV,Ather,Silver,Jaipur
+CU01428,Corporate,Hatchback,Hyundai,Standard,Jaipur
+CU01429,Individual,Hatchback,Hyundai,Fleet,Jaipur
+CU01430,Ride-hailing,Delivery Van,MG,Standard,Mumbai
+CU01431,Ride-hailing,Hatchback,Ather,Fleet,Chennai
+CU01432,Ride-hailing,Sedan,Tata,Standard,Jaipur
+CU01433,Corporate,Sedan,Other,Standard,Delhi
+CU01434,Individual,SUV,Ather,Silver,Pune
+CU01435,Corporate,Sedan,Mahindra,Fleet,Chennai
+CU01436,Individual,SUV,Other,Silver,Mumbai
+CU01437,Fleet,Two-wheeler,MG,Gold,Jaipur
+CU01438,Fleet,Delivery Van,Mahindra,Silver,Pune
+CU01439,Fleet,Hatchback,Hyundai,Gold,Delhi
+CU01440,Corporate,Sedan,Tata,Gold,Jaipur
+CU01441,Individual,Two-wheeler,Tata,Gold,Ahmedabad
+CU01442,Ride-hailing,SUV,MG,Fleet,Jaipur
+CU01443,Corporate,Delivery Van,Tata,Silver,Mumbai
+CU01444,Corporate,Two-wheeler,Other,Gold,Mumbai
+CU01445,Ride-hailing,Sedan,Ather,Standard,Mumbai
+CU01446,Fleet,Two-wheeler,MG,Silver,Delhi
+CU01447,Fleet,SUV,BYD,Standard,Pune
+CU01448,Individual,Two-wheeler,Ola,Standard,Chennai
+CU01449,Corporate,Sedan,MG,Fleet,Delhi
+CU01450,Corporate,Hatchback,Ather,Silver,Pune
+CU01451,Ride-hailing,Hatchback,Other,Standard,Pune
+CU01452,Individual,Hatchback,Ola,Gold,Pune
+CU01453,Fleet,Hatchback,Other,Standard,Hyderabad
+CU01454,Ride-hailing,Hatchback,MG,Standard,Mumbai
+CU01455,Corporate,Two-wheeler,Ola,Standard,Ahmedabad
+CU01456,Fleet,Delivery Van,Tata,Fleet,Ahmedabad
+CU01457,Ride-hailing,Two-wheeler,MG,Gold,Mumbai
+CU01458,Ride-hailing,Delivery Van,Ather,Silver,Pune
+CU01459,Individual,Hatchback,MG,Silver,Bengaluru
+CU01460,Corporate,SUV,Ola,Fleet,Jaipur
+CU01461,Fleet,Sedan,Hyundai,Standard,Mumbai
+CU01462,Fleet,SUV,Ola,Gold,Hyderabad
+CU01463,Fleet,Sedan,Other,Gold,Chennai
+CU01464,Corporate,SUV,Tata,Silver,Mumbai
+CU01465,Fleet,Delivery Van,Tata,Fleet,Chennai
+CU01466,Fleet,Sedan,Mahindra,Standard,Chennai
+CU01467,Fleet,Two-wheeler,Other,Gold,Chennai
+CU01468,Corporate,Two-wheeler,Ather,Silver,Pune
+CU01469,Ride-hailing,Hatchback,Other,Silver,Mumbai
+CU01470,Fleet,Sedan,Other,Silver,Delhi
+CU01471,Ride-hailing,SUV,Ola,Silver,Ahmedabad
+CU01472,Fleet,Hatchback,Ather,Standard,Pune
+CU01473,Corporate,Hatchback,MG,Silver,Hyderabad
+CU01474,Ride-hailing,Sedan,Ather,Standard,Mumbai
+CU01475,Fleet,Sedan,BYD,Silver,Delhi
+CU01476,Corporate,Sedan,Ather,Silver,Bengaluru
+CU01477,Fleet,Hatchback,Hyundai,Gold,Pune
+CU01478,Individual,Sedan,Ola,Standard,Chennai
+CU01479,Fleet,SUV,Other,Silver,Chennai
+CU01480,Corporate,Sedan,Ola,Standard,Pune
+CU01481,Fleet,Sedan,Mahindra,Silver,Ahmedabad
+CU01482,Corporate,SUV,Ola,Silver,Mumbai
+CU01483,Fleet,Delivery Van,BYD,Silver,Chennai
+CU01484,Fleet,Hatchback,BYD,Silver,Jaipur
+CU01485,Fleet,Hatchback,Other,Standard,Bengaluru
+CU01486,Ride-hailing,Delivery Van,Ather,Fleet,Jaipur
+CU01487,Fleet,SUV,Ather,Fleet,Jaipur
+CU01488,Ride-hailing,SUV,Ola,Standard,Delhi
+CU01489,Fleet,Sedan,Other,Silver,Ahmedabad
+CU01490,Fleet,SUV,Ola,Fleet,Bengaluru
+CU01491,Corporate,SUV,MG,Silver,Pune
+CU01492,Corporate,Two-wheeler,Ather,Silver,Mumbai
+CU01493,Ride-hailing,Delivery Van,Ather,Fleet,Jaipur
+CU01494,Ride-hailing,Two-wheeler,Ola,Gold,Jaipur
+CU01495,Corporate,SUV,Ola,Standard,Bengaluru
+CU01496,Ride-hailing,Sedan,BYD,Standard,Chennai
+CU01497,Individual,SUV,MG,Gold,Delhi
+CU01498,Individual,Hatchback,MG,Gold,Mumbai
+CU01499,Fleet,SUV,Mahindra,Gold,Hyderabad
+CU01500,Corporate,SUV,Mahindra,Silver,Hyderabad
+CU01501,Individual,SUV,BYD,Gold,Ahmedabad
+CU01502,Ride-hailing,Delivery Van,Tata,Fleet,Bengaluru
+CU01503,Ride-hailing,Sedan,Mahindra,Silver,Jaipur
+CU01504,Fleet,Delivery Van,Other,Fleet,Chennai
+CU01505,Individual,SUV,Mahindra,Fleet,Ahmedabad
+CU01506,Fleet,Two-wheeler,Other,Standard,Chennai
+CU01507,Fleet,Delivery Van,Hyundai,Gold,Mumbai
+CU01508,Ride-hailing,SUV,Ather,Silver,Ahmedabad
+CU01509,Ride-hailing,Two-wheeler,BYD,Gold,Mumbai
+CU01510,Individual,Sedan,Hyundai,Gold,Ahmedabad
+CU01511,Ride-hailing,Sedan,Ola,Standard,Ahmedabad
+CU01512,Fleet,Two-wheeler,MG,Gold,Jaipur
+CU01513,Corporate,Hatchback,Hyundai,Standard,Bengaluru
+CU01514,Individual,Delivery Van,Other,Standard,Bengaluru
+CU01515,Fleet,Hatchback,Ola,Gold,Delhi
+CU01516,Fleet,SUV,MG,Fleet,Mumbai
+CU01517,Corporate,Delivery Van,Tata,Silver,Chennai
+CU01518,Ride-hailing,Two-wheeler,Hyundai,Standard,Bengaluru
+CU01519,Ride-hailing,Two-wheeler,MG,Fleet,Delhi
+CU01520,Fleet,Sedan,BYD,Fleet,Jaipur
+CU01521,Fleet,Delivery Van,BYD,Silver,Jaipur
+CU01522,Corporate,Sedan,Tata,Silver,Jaipur
+CU01523,Individual,Two-wheeler,Mahindra,Gold,Jaipur
+CU01524,Ride-hailing,Two-wheeler,Tata,Standard,Hyderabad
+CU01525,Ride-hailing,SUV,BYD,Fleet,Bengaluru
+CU01526,Ride-hailing,Sedan,Hyundai,Fleet,Jaipur
+CU01527,Ride-hailing,Sedan,MG,Fleet,Mumbai
+CU01528,Fleet,Sedan,BYD,Gold,Pune
+CU01529,Fleet,Two-wheeler,Ola,Standard,Chennai
+CU01530,Individual,Hatchback,Ather,Fleet,Jaipur
+CU01531,Fleet,SUV,Mahindra,Standard,Jaipur
+CU01532,Individual,Hatchback,Other,Fleet,Chennai
+CU01533,Ride-hailing,Sedan,Ola,Standard,Mumbai
+CU01534,Corporate,Hatchback,Hyundai,Gold,Jaipur
+CU01535,Ride-hailing,Two-wheeler,MG,Standard,Delhi
+CU01536,Ride-hailing,Sedan,Other,Gold,Bengaluru
+CU01537,Fleet,Hatchback,MG,Silver,Hyderabad
+CU01538,Individual,Delivery Van,Ola,Silver,Pune
+CU01539,Individual,SUV,Hyundai,Fleet,Chennai
+CU01540,Fleet,Sedan,Tata,Silver,Jaipur
+CU01541,Individual,Delivery Van,MG,Fleet,Hyderabad
+CU01542,Ride-hailing,Hatchback,Tata,Standard,Ahmedabad
+CU01543,Fleet,Sedan,Ather,Silver,Delhi
+CU01544,Individual,Hatchback,Ola,Standard,Mumbai
+CU01545,Corporate,Sedan,MG,Silver,Pune
+CU01546,Fleet,Sedan,Tata,Fleet,Pune
+CU01547,Corporate,SUV,Mahindra,Silver,Ahmedabad
+CU01548,Ride-hailing,Hatchback,Mahindra,Silver,Pune
+CU01549,Corporate,SUV,Hyundai,Standard,Ahmedabad
+CU01550,Corporate,Hatchback,Ola,Silver,Jaipur
+CU01551,Fleet,Hatchback,BYD,Gold,Mumbai
+CU01552,Individual,Sedan,Ola,Gold,Jaipur
+CU01553,Individual,Delivery Van,Hyundai,Gold,Pune
+CU01554,Corporate,Two-wheeler,Hyundai,Gold,Bengaluru
+CU01555,Corporate,Two-wheeler,MG,Gold,Mumbai
+CU01556,Ride-hailing,Two-wheeler,Mahindra,Standard,Delhi
+CU01557,Individual,Delivery Van,MG,Gold,Delhi
+CU01558,Ride-hailing,Sedan,MG,Standard,Bengaluru
+CU01559,Corporate,Two-wheeler,BYD,Silver,Bengaluru
+CU01560,Ride-hailing,Sedan,Tata,Silver,Jaipur
+CU01561,Corporate,Sedan,BYD,Gold,Mumbai
+CU01562,Ride-hailing,SUV,Tata,Silver,Chennai
+CU01563,Corporate,Sedan,Mahindra,Standard,Delhi
+CU01564,Fleet,Delivery Van,Ola,Gold,Bengaluru
+CU01565,Ride-hailing,Hatchback,MG,Fleet,Pune
+CU01566,Fleet,Hatchback,Hyundai,Silver,Bengaluru
+CU01567,Individual,Sedan,Mahindra,Silver,Pune
+CU01568,Ride-hailing,Two-wheeler,BYD,Silver,Delhi
+CU01569,Fleet,Two-wheeler,Hyundai,Silver,Hyderabad
+CU01570,Corporate,Delivery Van,Other,Silver,Hyderabad
+CU01571,Ride-hailing,Hatchback,Ather,Fleet,Ahmedabad
+CU01572,Fleet,Two-wheeler,Other,Fleet,Ahmedabad
+CU01573,Fleet,Two-wheeler,Tata,Fleet,Ahmedabad
+CU01574,Individual,SUV,Hyundai,Silver,Hyderabad
+CU01575,Ride-hailing,Two-wheeler,BYD,Fleet,Hyderabad
+CU01576,Ride-hailing,Delivery Van,Other,Standard,Chennai
+CU01577,Fleet,Two-wheeler,Mahindra,Silver,Delhi
+CU01578,Individual,Hatchback,Ather,Fleet,Ahmedabad
+CU01579,Ride-hailing,Two-wheeler,Ather,Fleet,Jaipur
+CU01580,Corporate,Delivery Van,MG,Fleet,Mumbai
+CU01581,Individual,Two-wheeler,Hyundai,Silver,Ahmedabad
+CU01582,Corporate,SUV,Other,Gold,Mumbai
+CU01583,Ride-hailing,Two-wheeler,Mahindra,Silver,Jaipur
+CU01584,Individual,SUV,Tata,Silver,Hyderabad
+CU01585,Ride-hailing,Sedan,BYD,Silver,Bengaluru
+CU01586,Individual,Hatchback,MG,Fleet,Ahmedabad
+CU01587,Individual,Delivery Van,Mahindra,Fleet,Bengaluru
+CU01588,Ride-hailing,SUV,BYD,Fleet,Hyderabad
+CU01589,Ride-hailing,Hatchback,MG,Gold,Bengaluru
+CU01590,Corporate,Sedan,Ola,Gold,Mumbai
+CU01591,Fleet,Two-wheeler,Tata,Standard,Pune
+CU01592,Ride-hailing,Delivery Van,Ola,Gold,Ahmedabad
+CU01593,Fleet,Sedan,Ather,Silver,Bengaluru
+CU01594,Fleet,Two-wheeler,Hyundai,Standard,Jaipur
+CU01595,Fleet,Sedan,Mahindra,Standard,Bengaluru
+CU01596,Fleet,SUV,Ola,Fleet,Pune
+CU01597,Fleet,Hatchback,BYD,Standard,Ahmedabad
+CU01598,Individual,SUV,MG,Gold,Mumbai
+CU01599,Fleet,Two-wheeler,Other,Standard,Mumbai
+CU01600,Individual,SUV,Tata,Standard,Pune
+CU01601,Fleet,Delivery Van,Tata,Fleet,Hyderabad
+CU01602,Ride-hailing,Two-wheeler,Ather,Fleet,Chennai
+CU01603,Corporate,SUV,Ather,Silver,Chennai
+CU01604,Ride-hailing,Two-wheeler,Tata,Gold,Chennai
+CU01605,Individual,Hatchback,Other,Fleet,Bengaluru
+CU01606,Individual,Delivery Van,MG,Gold,Delhi
+CU01607,Corporate,Two-wheeler,Other,Fleet,Delhi
+CU01608,Individual,SUV,Tata,Gold,Mumbai
+CU01609,Corporate,Two-wheeler,Mahindra,Fleet,Ahmedabad
+CU01610,Individual,SUV,Ola,Fleet,Pune
+CU01611,Ride-hailing,SUV,Mahindra,Silver,Mumbai
+CU01612,Fleet,Two-wheeler,MG,Gold,Jaipur
+CU01613,Fleet,Two-wheeler,MG,Fleet,Delhi
+CU01614,Fleet,Sedan,Hyundai,Standard,Pune
+CU01615,Ride-hailing,Hatchback,Hyundai,Gold,Ahmedabad
+CU01616,Corporate,Sedan,BYD,Fleet,Pune
+CU01617,Fleet,Delivery Van,Other,Standard,Chennai
+CU01618,Fleet,Delivery Van,MG,Gold,Ahmedabad
+CU01619,Ride-hailing,Delivery Van,Ola,Silver,Delhi
+CU01620,Corporate,Hatchback,BYD,Standard,Pune
+CU01621,Individual,SUV,Mahindra,Standard,Chennai
+CU01622,Fleet,SUV,Ola,Standard,Hyderabad
+CU01623,Individual,Delivery Van,Mahindra,Fleet,Ahmedabad
+CU01624,Corporate,SUV,Hyundai,Silver,Pune
+CU01625,Ride-hailing,Hatchback,Other,Gold,Bengaluru
+CU01626,Corporate,Sedan,Other,Fleet,Bengaluru
+CU01627,Corporate,Sedan,Tata,Gold,Hyderabad
+CU01628,Individual,SUV,Other,Silver,Jaipur
+CU01629,Corporate,Two-wheeler,Tata,Gold,Bengaluru
+CU01630,Fleet,Sedan,Tata,Silver,Jaipur
+CU01631,Ride-hailing,SUV,Hyundai,Standard,Ahmedabad
+CU01632,Corporate,Two-wheeler,Other,Gold,Ahmedabad
+CU01633,Ride-hailing,Hatchback,BYD,Gold,Delhi
+CU01634,Ride-hailing,Hatchback,Hyundai,Gold,Mumbai
+CU01635,Corporate,Two-wheeler,Hyundai,Silver,Jaipur
+CU01636,Ride-hailing,SUV,Hyundai,Silver,Delhi
+CU01637,Fleet,Hatchback,Ather,Standard,Bengaluru
+CU01638,Ride-hailing,Two-wheeler,Hyundai,Standard,Pune
+CU01639,Corporate,Two-wheeler,Hyundai,Standard,Pune
+CU01640,Corporate,Delivery Van,Ola,Silver,Ahmedabad
+CU01641,Fleet,Hatchback,MG,Silver,Ahmedabad
+CU01642,Ride-hailing,SUV,Hyundai,Fleet,Pune
+CU01643,Ride-hailing,Two-wheeler,BYD,Fleet,Chennai
+CU01644,Individual,Hatchback,MG,Standard,Pune
+CU01645,Ride-hailing,Delivery Van,Mahindra,Standard,Jaipur
+CU01646,Corporate,Hatchback,Hyundai,Fleet,Jaipur
+CU01647,Ride-hailing,SUV,Hyundai,Standard,Chennai
+CU01648,Individual,Delivery Van,Hyundai,Fleet,Mumbai
+CU01649,Ride-hailing,Delivery Van,Other,Standard,Pune
+CU01650,Fleet,Hatchback,Hyundai,Silver,Mumbai
+CU01651,Ride-hailing,SUV,MG,Standard,Bengaluru
+CU01652,Fleet,Sedan,MG,Gold,Mumbai
+CU01653,Individual,Hatchback,BYD,Gold,Bengaluru
+CU01654,Ride-hailing,Hatchback,Mahindra,Gold,Mumbai
+CU01655,Corporate,Delivery Van,Other,Silver,Jaipur
+CU01656,Corporate,Delivery Van,Ather,Silver,Pune
+CU01657,Individual,Sedan,Tata,Silver,Bengaluru
+CU01658,Corporate,Sedan,Hyundai,Silver,Chennai
+CU01659,Corporate,Sedan,Ola,Standard,Hyderabad
+CU01660,Corporate,Two-wheeler,Hyundai,Fleet,Jaipur
+CU01661,Individual,SUV,Ola,Silver,Delhi
+CU01662,Individual,SUV,Mahindra,Gold,Bengaluru
+CU01663,Ride-hailing,Sedan,Ather,Fleet,Ahmedabad
+CU01664,Individual,Delivery Van,Mahindra,Standard,Hyderabad
+CU01665,Individual,Delivery Van,MG,Fleet,Pune
+CU01666,Corporate,Hatchback,Ather,Gold,Hyderabad
+CU01667,Fleet,Sedan,BYD,Standard,Pune
+CU01668,Ride-hailing,Sedan,Ola,Standard,Pune
+CU01669,Fleet,Delivery Van,BYD,Fleet,Pune
+CU01670,Corporate,Delivery Van,BYD,Gold,Pune
+CU01671,Individual,Sedan,Ather,Fleet,Bengaluru
+CU01672,Corporate,Delivery Van,Ola,Fleet,Bengaluru
+CU01673,Corporate,Hatchback,Hyundai,Silver,Bengaluru
+CU01674,Ride-hailing,Delivery Van,BYD,Standard,Chennai
+CU01675,Fleet,Delivery Van,Ola,Fleet,Bengaluru
+CU01676,Ride-hailing,SUV,Other,Gold,Hyderabad
+CU01677,Ride-hailing,Delivery Van,Mahindra,Gold,Pune
+CU01678,Corporate,Two-wheeler,Ather,Standard,Pune
+CU01679,Individual,Sedan,MG,Silver,Mumbai
+CU01680,Individual,SUV,Other,Standard,Ahmedabad
+CU01681,Fleet,Two-wheeler,Other,Standard,Ahmedabad
+CU01682,Individual,Delivery Van,Mahindra,Standard,Ahmedabad
+CU01683,Corporate,Sedan,Tata,Fleet,Bengaluru
+CU01684,Fleet,Sedan,MG,Gold,Bengaluru
+CU01685,Corporate,Hatchback,Ola,Fleet,Ahmedabad
+CU01686,Fleet,SUV,MG,Gold,Delhi
+CU01687,Individual,SUV,BYD,Fleet,Hyderabad
+CU01688,Corporate,Sedan,Tata,Fleet,Delhi
+CU01689,Corporate,Delivery Van,Tata,Fleet,Jaipur
+CU01690,Individual,SUV,Tata,Fleet,Chennai
+CU01691,Corporate,SUV,MG,Standard,Chennai
+CU01692,Fleet,Two-wheeler,Ather,Standard,Pune
+CU01693,Ride-hailing,Two-wheeler,Mahindra,Standard,Bengaluru
+CU01694,Ride-hailing,Hatchback,Other,Standard,Bengaluru
+CU01695,Corporate,Sedan,Other,Fleet,Chennai
+CU01696,Corporate,SUV,Ola,Silver,Hyderabad
+CU01697,Individual,Two-wheeler,Other,Silver,Bengaluru
+CU01698,Corporate,Two-wheeler,Tata,Gold,Delhi
+CU01699,Individual,Sedan,BYD,Standard,Bengaluru
+CU01700,Ride-hailing,Two-wheeler,Ather,Standard,Bengaluru
+CU01701,Fleet,Two-wheeler,BYD,Standard,Ahmedabad
+CU01702,Ride-hailing,Delivery Van,Other,Silver,Chennai
+CU01703,Ride-hailing,Delivery Van,Ola,Silver,Pune
+CU01704,Individual,Hatchback,Hyundai,Silver,Chennai
+CU01705,Individual,Sedan,Tata,Gold,Ahmedabad
+CU01706,Individual,Two-wheeler,Other,Gold,Hyderabad
+CU01707,Ride-hailing,Hatchback,Ola,Silver,Bengaluru
+CU01708,Fleet,Sedan,BYD,Standard,Hyderabad
+CU01709,Fleet,Two-wheeler,Mahindra,Fleet,Pune
+CU01710,Fleet,Sedan,Hyundai,Silver,Pune
+CU01711,Fleet,Two-wheeler,Tata,Gold,Delhi
+CU01712,Fleet,Two-wheeler,Tata,Silver,Pune
+CU01713,Individual,Two-wheeler,Ola,Gold,Delhi
+CU01714,Fleet,SUV,Ola,Fleet,Mumbai
+CU01715,Ride-hailing,Hatchback,BYD,Standard,Hyderabad
+CU01716,Corporate,SUV,Ather,Fleet,Delhi
+CU01717,Corporate,Hatchback,Hyundai,Standard,Mumbai
+CU01718,Individual,SUV,Mahindra,Gold,Jaipur
+CU01719,Corporate,Delivery Van,MG,Fleet,Bengaluru
+CU01720,Corporate,Two-wheeler,Ather,Gold,Hyderabad
+CU01721,Individual,Hatchback,Tata,Silver,Chennai
+CU01722,Corporate,SUV,Ather,Silver,Hyderabad
+CU01723,Fleet,Delivery Van,Ola,Standard,Pune
+CU01724,Fleet,Delivery Van,MG,Standard,Delhi
+CU01725,Fleet,Two-wheeler,MG,Standard,Chennai
+CU01726,Corporate,Two-wheeler,Mahindra,Silver,Mumbai
+CU01727,Fleet,Sedan,Ola,Gold,Chennai
+CU01728,Corporate,Two-wheeler,MG,Fleet,Pune
+CU01729,Ride-hailing,Two-wheeler,Tata,Silver,Hyderabad
+CU01730,Fleet,SUV,Tata,Standard,Delhi
+CU01731,Ride-hailing,Two-wheeler,MG,Silver,Jaipur
+CU01732,Ride-hailing,Delivery Van,Ola,Fleet,Hyderabad
+CU01733,Fleet,Sedan,Tata,Silver,Delhi
+CU01734,Individual,Delivery Van,Other,Gold,Hyderabad
+CU01735,Fleet,SUV,BYD,Standard,Bengaluru
+CU01736,Fleet,Hatchback,Mahindra,Gold,Mumbai
+CU01737,Fleet,SUV,Hyundai,Gold,Mumbai
+CU01738,Fleet,Sedan,MG,Standard,Chennai
+CU01739,Corporate,SUV,MG,Gold,Bengaluru
+CU01740,Ride-hailing,Delivery Van,BYD,Gold,Mumbai
+CU01741,Individual,SUV,Mahindra,Gold,Bengaluru
+CU01742,Corporate,Hatchback,MG,Fleet,Hyderabad
+CU01743,Fleet,Two-wheeler,Mahindra,Gold,Hyderabad
+CU01744,Fleet,Delivery Van,Ola,Silver,Jaipur
+CU01745,Fleet,Two-wheeler,Ather,Silver,Jaipur
+CU01746,Individual,Two-wheeler,Hyundai,Fleet,Bengaluru
+CU01747,Fleet,Sedan,Other,Silver,Hyderabad
+CU01748,Individual,SUV,Hyundai,Silver,Ahmedabad
+CU01749,Fleet,Hatchback,Hyundai,Standard,Ahmedabad
+CU01750,Fleet,Two-wheeler,Ola,Standard,Bengaluru
+CU01751,Individual,Delivery Van,MG,Fleet,Ahmedabad
+CU01752,Individual,Hatchback,Tata,Standard,Bengaluru
+CU01753,Fleet,Hatchback,BYD,Silver,Mumbai
+CU01754,Individual,Hatchback,Ather,Standard,Delhi
+CU01755,Fleet,Two-wheeler,Other,Silver,Hyderabad
+CU01756,Corporate,Two-wheeler,Hyundai,Silver,Mumbai
+CU01757,Corporate,Delivery Van,MG,Standard,Mumbai
+CU01758,Individual,Delivery Van,BYD,Standard,Ahmedabad
+CU01759,Fleet,Hatchback,Mahindra,Standard,Delhi
+CU01760,Ride-hailing,Two-wheeler,Hyundai,Gold,Hyderabad
+CU01761,Fleet,Two-wheeler,MG,Fleet,Bengaluru
+CU01762,Individual,Sedan,MG,Gold,Chennai
+CU01763,Individual,Delivery Van,Ather,Standard,Chennai
+CU01764,Individual,Hatchback,Hyundai,Silver,Ahmedabad
+CU01765,Corporate,Delivery Van,Hyundai,Fleet,Bengaluru
+CU01766,Corporate,Delivery Van,BYD,Gold,Pune
+CU01767,Corporate,Two-wheeler,Ather,Gold,Pune
+CU01768,Individual,Sedan,Hyundai,Gold,Bengaluru
+CU01769,Ride-hailing,Two-wheeler,Other,Standard,Pune
+CU01770,Ride-hailing,SUV,Hyundai,Standard,Chennai
+CU01771,Fleet,Sedan,Ola,Gold,Chennai
+CU01772,Ride-hailing,Two-wheeler,Other,Fleet,Chennai
+CU01773,Fleet,Sedan,Ola,Fleet,Jaipur
+CU01774,Ride-hailing,Delivery Van,Mahindra,Fleet,Pune
+CU01775,Ride-hailing,Delivery Van,Mahindra,Standard,Delhi
+CU01776,Corporate,Hatchback,Mahindra,Standard,Chennai
+CU01777,Ride-hailing,Sedan,MG,Standard,Chennai
+CU01778,Corporate,Sedan,BYD,Fleet,Bengaluru
+CU01779,Ride-hailing,Sedan,Mahindra,Silver,Mumbai
+CU01780,Fleet,Hatchback,Hyundai,Fleet,Mumbai
+CU01781,Ride-hailing,SUV,Tata,Standard,Pune
+CU01782,Ride-hailing,Delivery Van,Hyundai,Standard,Bengaluru
+CU01783,Corporate,Sedan,MG,Silver,Pune
+CU01784,Individual,Delivery Van,Ola,Silver,Bengaluru
+CU01785,Ride-hailing,Sedan,BYD,Fleet,Ahmedabad
+CU01786,Corporate,Two-wheeler,Tata,Gold,Pune
+CU01787,Fleet,Hatchback,Tata,Silver,Bengaluru
+CU01788,Individual,Two-wheeler,Ola,Fleet,Hyderabad
+CU01789,Corporate,Sedan,Ola,Silver,Hyderabad
+CU01790,Individual,Delivery Van,Ola,Silver,Delhi
+CU01791,Ride-hailing,Delivery Van,Tata,Silver,Ahmedabad
+CU01792,Fleet,Delivery Van,MG,Fleet,Jaipur
+CU01793,Corporate,Two-wheeler,Ola,Silver,Mumbai
+CU01794,Corporate,Two-wheeler,Mahindra,Gold,Pune
+CU01795,Individual,Hatchback,Ather,Gold,Mumbai
+CU01796,Fleet,SUV,Hyundai,Standard,Pune
+CU01797,Fleet,Delivery Van,Tata,Gold,Delhi
+CU01798,Fleet,Hatchback,Mahindra,Gold,Pune
+CU01799,Individual,Delivery Van,Other,Standard,Mumbai
+CU01800,Corporate,Hatchback,BYD,Standard,Chennai
+CU01801,Corporate,Two-wheeler,Mahindra,Gold,Ahmedabad
+CU01802,Corporate,Sedan,MG,Gold,Ahmedabad
+CU01803,Individual,Delivery Van,Hyundai,Standard,Ahmedabad
+CU01804,Ride-hailing,Delivery Van,Tata,Gold,Bengaluru
+CU01805,Fleet,Two-wheeler,MG,Standard,Delhi
+CU01806,Fleet,Sedan,Hyundai,Gold,Jaipur
+CU01807,Fleet,SUV,BYD,Gold,Ahmedabad
+CU01808,Individual,Two-wheeler,Mahindra,Silver,Pune
+CU01809,Fleet,Delivery Van,Other,Standard,Mumbai
+CU01810,Fleet,SUV,MG,Fleet,Pune
+CU01811,Ride-hailing,SUV,Hyundai,Gold,Bengaluru
+CU01812,Individual,SUV,Ather,Gold,Pune
+CU01813,Individual,Sedan,Other,Gold,Jaipur
+CU01814,Corporate,Two-wheeler,Hyundai,Standard,Jaipur
+CU01815,Individual,SUV,BYD,Fleet,Ahmedabad
+CU01816,Fleet,Two-wheeler,Ather,Gold,Chennai
+CU01817,Individual,Two-wheeler,Other,Gold,Mumbai
+CU01818,Individual,Sedan,Tata,Silver,Pune
+CU01819,Corporate,Two-wheeler,Hyundai,Fleet,Pune
+CU01820,Fleet,Two-wheeler,Other,Standard,Chennai
+CU01821,Ride-hailing,Two-wheeler,Other,Standard,Pune
+CU01822,Fleet,Hatchback,Ola,Fleet,Delhi
+CU01823,Ride-hailing,SUV,MG,Gold,Chennai
+CU01824,Ride-hailing,Sedan,Other,Standard,Hyderabad
+CU01825,Ride-hailing,Hatchback,Hyundai,Fleet,Bengaluru
+CU01826,Fleet,SUV,Tata,Fleet,Mumbai
+CU01827,Corporate,Two-wheeler,Other,Silver,Mumbai
+CU01828,Fleet,Hatchback,Ola,Gold,Hyderabad
+CU01829,Fleet,Hatchback,Hyundai,Standard,Hyderabad
+CU01830,Ride-hailing,Hatchback,BYD,Fleet,Ahmedabad
+CU01831,Fleet,SUV,Hyundai,Standard,Pune
+CU01832,Ride-hailing,SUV,BYD,Silver,Delhi
+CU01833,Corporate,Two-wheeler,Other,Fleet,Bengaluru
+CU01834,Ride-hailing,SUV,Ola,Standard,Delhi
+CU01835,Individual,Delivery Van,Hyundai,Gold,Chennai
+CU01836,Individual,Sedan,Other,Silver,Jaipur
+CU01837,Corporate,Hatchback,Ola,Gold,Mumbai
+CU01838,Ride-hailing,Sedan,Other,Standard,Mumbai
+CU01839,Fleet,Sedan,Ola,Silver,Ahmedabad
+CU01840,Fleet,SUV,Mahindra,Silver,Mumbai
+CU01841,Corporate,SUV,Tata,Gold,Hyderabad
+CU01842,Individual,Two-wheeler,Other,Fleet,Ahmedabad
+CU01843,Corporate,SUV,Ola,Gold,Pune
+CU01844,Fleet,Two-wheeler,Ola,Gold,Bengaluru
+CU01845,Fleet,Delivery Van,Ola,Fleet,Hyderabad
+CU01846,Ride-hailing,SUV,MG,Standard,Pune
+CU01847,Individual,Hatchback,Ola,Standard,Jaipur
+CU01848,Individual,Two-wheeler,Tata,Gold,Ahmedabad
+CU01849,Fleet,Sedan,Other,Fleet,Pune
+CU01850,Fleet,Two-wheeler,MG,Gold,Jaipur
+CU01851,Ride-hailing,Two-wheeler,Tata,Gold,Delhi
+CU01852,Corporate,SUV,BYD,Gold,Ahmedabad
+CU01853,Fleet,Hatchback,Ola,Standard,Mumbai
+CU01854,Individual,Sedan,Ather,Gold,Chennai
+CU01855,Fleet,Delivery Van,Ola,Silver,Ahmedabad
+CU01856,Fleet,Delivery Van,Ola,Standard,Ahmedabad
+CU01857,Fleet,Two-wheeler,Hyundai,Fleet,Chennai
+CU01858,Fleet,Two-wheeler,Mahindra,Standard,Bengaluru
+CU01859,Individual,Delivery Van,Ola,Gold,Bengaluru
+CU01860,Corporate,Sedan,MG,Standard,Mumbai
+CU01861,Ride-hailing,Hatchback,Hyundai,Standard,Pune
+CU01862,Ride-hailing,Hatchback,Hyundai,Fleet,Chennai
+CU01863,Fleet,Sedan,Mahindra,Gold,Delhi
+CU01864,Fleet,Two-wheeler,BYD,Standard,Hyderabad
+CU01865,Individual,Sedan,Tata,Standard,Pune
+CU01866,Ride-hailing,Delivery Van,MG,Standard,Bengaluru
+CU01867,Corporate,SUV,Hyundai,Standard,Pune
+CU01868,Ride-hailing,SUV,Mahindra,Fleet,Pune
+CU01869,Ride-hailing,Hatchback,Ola,Standard,Jaipur
+CU01870,Individual,Sedan,Ola,Fleet,Chennai
+CU01871,Ride-hailing,Sedan,Hyundai,Gold,Mumbai
+CU01872,Fleet,Delivery Van,Tata,Standard,Chennai
+CU01873,Corporate,Two-wheeler,Tata,Silver,Hyderabad
+CU01874,Individual,Sedan,Tata,Standard,Bengaluru
+CU01875,Fleet,SUV,MG,Silver,Mumbai
+CU01876,Corporate,Sedan,Mahindra,Standard,Bengaluru
+CU01877,Corporate,SUV,Other,Silver,Pune
+CU01878,Corporate,Delivery Van,BYD,Fleet,Jaipur
+CU01879,Ride-hailing,Delivery Van,Ola,Silver,Hyderabad
+CU01880,Fleet,Sedan,BYD,Fleet,Pune
+CU01881,Corporate,Sedan,Mahindra,Fleet,Ahmedabad
+CU01882,Ride-hailing,Two-wheeler,BYD,Gold,Pune
+CU01883,Ride-hailing,Two-wheeler,Mahindra,Gold,Chennai
+CU01884,Individual,Two-wheeler,Hyundai,Standard,Hyderabad
+CU01885,Ride-hailing,SUV,Ather,Fleet,Mumbai
+CU01886,Individual,Sedan,Ather,Fleet,Bengaluru
+CU01887,Corporate,Sedan,MG,Silver,Chennai
+CU01888,Corporate,Sedan,Ather,Standard,Mumbai
+CU01889,Corporate,Hatchback,Ather,Silver,Jaipur
+CU01890,Corporate,Sedan,MG,Fleet,Hyderabad
+CU01891,Fleet,Delivery Van,Mahindra,Standard,Hyderabad
+CU01892,Individual,Delivery Van,Ola,Fleet,Chennai
+CU01893,Corporate,Sedan,Mahindra,Standard,Jaipur
+CU01894,Ride-hailing,Hatchback,BYD,Fleet,Pune
+CU01895,Individual,Two-wheeler,Hyundai,Gold,Ahmedabad
+CU01896,Fleet,Delivery Van,Tata,Gold,Mumbai
+CU01897,Individual,Two-wheeler,BYD,Silver,Ahmedabad
+CU01898,Individual,Delivery Van,Tata,Gold,Mumbai
+CU01899,Individual,Two-wheeler,MG,Fleet,Hyderabad
+CU01900,Corporate,SUV,Ather,Fleet,Pune
+CU01901,Corporate,Two-wheeler,Tata,Fleet,Hyderabad
+CU01902,Ride-hailing,Two-wheeler,MG,Gold,Pune
+CU01903,Individual,Sedan,Tata,Standard,Bengaluru
+CU01904,Individual,SUV,Ola,Silver,Bengaluru
+CU01905,Individual,Sedan,Ather,Standard,Mumbai
+CU01906,Corporate,Hatchback,MG,Standard,Hyderabad
+CU01907,Individual,SUV,Ather,Fleet,Hyderabad
+CU01908,Fleet,Sedan,Other,Standard,Bengaluru
+CU01909,Corporate,Sedan,Ola,Fleet,Pune
+CU01910,Fleet,Delivery Van,Other,Fleet,Hyderabad
+CU01911,Corporate,Two-wheeler,Mahindra,Standard,Hyderabad
+CU01912,Corporate,Hatchback,Ather,Silver,Delhi
+CU01913,Individual,Hatchback,Other,Standard,Delhi
+CU01914,Individual,Sedan,Other,Fleet,Delhi
+CU01915,Ride-hailing,Hatchback,Ather,Silver,Chennai
+CU01916,Corporate,Two-wheeler,Hyundai,Standard,Bengaluru
+CU01917,Fleet,SUV,Ola,Fleet,Delhi
+CU01918,Ride-hailing,Sedan,MG,Gold,Ahmedabad
+CU01919,Fleet,SUV,MG,Silver,Jaipur
+CU01920,Individual,Hatchback,Mahindra,Standard,Jaipur
+CU01921,Fleet,SUV,Tata,Fleet,Jaipur
+CU01922,Corporate,SUV,MG,Standard,Chennai
+CU01923,Ride-hailing,Sedan,Hyundai,Fleet,Ahmedabad
+CU01924,Corporate,Hatchback,Other,Gold,Chennai
+CU01925,Individual,Hatchback,Ola,Fleet,Delhi
+CU01926,Corporate,Sedan,Ola,Silver,Hyderabad
+CU01927,Ride-hailing,Delivery Van,Ola,Standard,Mumbai
+CU01928,Fleet,Hatchback,Mahindra,Standard,Mumbai
+CU01929,Individual,Delivery Van,BYD,Silver,Pune
+CU01930,Individual,SUV,Mahindra,Fleet,Ahmedabad
+CU01931,Ride-hailing,Hatchback,Mahindra,Gold,Jaipur
+CU01932,Fleet,Sedan,Mahindra,Gold,Hyderabad
+CU01933,Corporate,Hatchback,MG,Silver,Jaipur
+CU01934,Corporate,Sedan,Hyundai,Gold,Pune
+CU01935,Fleet,Sedan,Ather,Fleet,Bengaluru
+CU01936,Individual,Two-wheeler,Ola,Gold,Mumbai
+CU01937,Fleet,SUV,MG,Silver,Mumbai
+CU01938,Corporate,Two-wheeler,Tata,Fleet,Delhi
+CU01939,Ride-hailing,Hatchback,Tata,Standard,Hyderabad
+CU01940,Fleet,Delivery Van,Hyundai,Silver,Pune
+CU01941,Individual,SUV,Ather,Fleet,Jaipur
+CU01942,Corporate,Delivery Van,BYD,Fleet,Hyderabad
+CU01943,Corporate,Two-wheeler,Tata,Gold,Hyderabad
+CU01944,Corporate,Delivery Van,Other,Standard,Hyderabad
+CU01945,Individual,Sedan,Ola,Silver,Bengaluru
+CU01946,Corporate,Two-wheeler,Tata,Silver,Ahmedabad
+CU01947,Corporate,Sedan,MG,Silver,Ahmedabad
+CU01948,Individual,SUV,Other,Silver,Hyderabad
+CU01949,Corporate,SUV,Ola,Fleet,Hyderabad
+CU01950,Corporate,Sedan,Tata,Gold,Pune
+CU01951,Ride-hailing,Two-wheeler,Ather,Gold,Pune
+CU01952,Individual,Two-wheeler,Hyundai,Fleet,Bengaluru
+CU01953,Corporate,Delivery Van,Hyundai,Gold,Jaipur
+CU01954,Corporate,Hatchback,BYD,Standard,Jaipur
+CU01955,Individual,Sedan,BYD,Standard,Mumbai
+CU01956,Ride-hailing,SUV,Tata,Fleet,Chennai
+CU01957,Individual,Hatchback,BYD,Silver,Chennai
+CU01958,Corporate,Delivery Van,Hyundai,Standard,Hyderabad
+CU01959,Fleet,Sedan,Ola,Standard,Hyderabad
+CU01960,Fleet,Hatchback,Other,Gold,Delhi
+CU01961,Ride-hailing,Two-wheeler,Ola,Standard,Hyderabad
+CU01962,Corporate,Delivery Van,BYD,Silver,Ahmedabad
+CU01963,Corporate,Delivery Van,Hyundai,Silver,Hyderabad
+CU01964,Fleet,Two-wheeler,Mahindra,Gold,Hyderabad
+CU01965,Individual,SUV,Other,Silver,Ahmedabad
+CU01966,Ride-hailing,Hatchback,Hyundai,Fleet,Chennai
+CU01967,Corporate,Two-wheeler,Ather,Fleet,Jaipur
+CU01968,Ride-hailing,Two-wheeler,Other,Standard,Mumbai
+CU01969,Ride-hailing,Hatchback,Hyundai,Gold,Delhi
+CU01970,Corporate,Sedan,BYD,Standard,Ahmedabad
+CU01971,Fleet,Two-wheeler,Tata,Fleet,Jaipur
+CU01972,Individual,Hatchback,Tata,Gold,Pune
+CU01973,Corporate,Delivery Van,MG,Gold,Jaipur
+CU01974,Corporate,Hatchback,MG,Standard,Delhi
+CU01975,Fleet,Delivery Van,Other,Silver,Delhi
+CU01976,Fleet,SUV,BYD,Standard,Jaipur
+CU01977,Fleet,Hatchback,MG,Standard,Bengaluru
+CU01978,Individual,Delivery Van,MG,Silver,Delhi
+CU01979,Individual,Two-wheeler,Tata,Fleet,Ahmedabad
+CU01980,Individual,Hatchback,BYD,Fleet,Jaipur
+CU01981,Fleet,Sedan,BYD,Fleet,Pune
+CU01982,Ride-hailing,Sedan,Tata,Silver,Bengaluru
+CU01983,Fleet,Sedan,Mahindra,Fleet,Jaipur
+CU01984,Corporate,SUV,MG,Fleet,Chennai
+CU01985,Corporate,Two-wheeler,Ola,Standard,Jaipur
+CU01986,Ride-hailing,Two-wheeler,Hyundai,Standard,Hyderabad
+CU01987,Ride-hailing,Hatchback,Ola,Standard,Hyderabad
+CU01988,Individual,Delivery Van,Other,Standard,Chennai
+CU01989,Fleet,Two-wheeler,Other,Gold,Mumbai
+CU01990,Fleet,SUV,Mahindra,Gold,Ahmedabad
+CU01991,Individual,Sedan,Hyundai,Gold,Chennai
+CU01992,Ride-hailing,Sedan,BYD,Gold,Ahmedabad
+CU01993,Individual,Two-wheeler,Ola,Fleet,Bengaluru
+CU01994,Corporate,Sedan,Ather,Gold,Ahmedabad
+CU01995,Individual,Hatchback,Tata,Silver,Delhi
+CU01996,Individual,Hatchback,Other,Fleet,Chennai
+CU01997,Fleet,Sedan,MG,Silver,Ahmedabad
+CU01998,Ride-hailing,Hatchback,Tata,Gold,Pune
+CU01999,Individual,Hatchback,Other,Gold,Mumbai
+CU02000,Fleet,SUV,MG,Fleet,Ahmedabad
+CU02001,Fleet,Delivery Van,Mahindra,Silver,Hyderabad
+CU02002,Ride-hailing,Two-wheeler,BYD,Silver,Delhi
+CU02003,Fleet,Two-wheeler,Mahindra,Standard,Mumbai
+CU02004,Individual,Sedan,Tata,Silver,Mumbai
+CU02005,Corporate,Two-wheeler,MG,Gold,Bengaluru
+CU02006,Ride-hailing,Sedan,Mahindra,Fleet,Chennai
+CU02007,Corporate,Delivery Van,Hyundai,Standard,Jaipur
+CU02008,Ride-hailing,Two-wheeler,MG,Standard,Bengaluru
+CU02009,Corporate,Hatchback,MG,Fleet,Delhi
+CU02010,Individual,Delivery Van,Ather,Standard,Delhi
+CU02011,Corporate,SUV,Ola,Gold,Pune
+CU02012,Fleet,SUV,MG,Silver,Hyderabad
+CU02013,Ride-hailing,Delivery Van,Tata,Standard,Jaipur
+CU02014,Corporate,Hatchback,Tata,Gold,Ahmedabad
+CU02015,Corporate,Sedan,Ather,Standard,Bengaluru
+CU02016,Fleet,Delivery Van,Ather,Standard,Delhi
+CU02017,Ride-hailing,Hatchback,Tata,Gold,Pune
+CU02018,Ride-hailing,Delivery Van,MG,Fleet,Bengaluru
+CU02019,Corporate,Hatchback,MG,Standard,Jaipur
+CU02020,Fleet,SUV,Ola,Fleet,Hyderabad
+CU02021,Fleet,Hatchback,Tata,Standard,Delhi
+CU02022,Ride-hailing,Hatchback,Other,Standard,Ahmedabad
+CU02023,Ride-hailing,Sedan,Ola,Fleet,Bengaluru
+CU02024,Individual,Two-wheeler,MG,Gold,Chennai
+CU02025,Fleet,SUV,Ola,Standard,Delhi
+CU02026,Fleet,Hatchback,Tata,Silver,Ahmedabad
+CU02027,Individual,Hatchback,Mahindra,Standard,Pune
+CU02028,Individual,Sedan,Other,Silver,Hyderabad
+CU02029,Individual,SUV,Ather,Silver,Hyderabad
+CU02030,Fleet,Delivery Van,Ola,Fleet,Pune
+CU02031,Individual,Hatchback,BYD,Silver,Jaipur
+CU02032,Corporate,Sedan,Other,Gold,Chennai
+CU02033,Corporate,Sedan,BYD,Gold,Pune
+CU02034,Individual,SUV,Ola,Fleet,Hyderabad
+CU02035,Individual,Sedan,Hyundai,Silver,Hyderabad
+CU02036,Fleet,Hatchback,Ather,Silver,Mumbai
+CU02037,Fleet,Two-wheeler,Other,Standard,Mumbai
+CU02038,Ride-hailing,Hatchback,BYD,Gold,Ahmedabad
+CU02039,Corporate,Hatchback,Tata,Gold,Ahmedabad
+CU02040,Ride-hailing,Hatchback,Ola,Fleet,Jaipur
+CU02041,Individual,Sedan,Mahindra,Fleet,Bengaluru
+CU02042,Ride-hailing,Delivery Van,Tata,Gold,Mumbai
+CU02043,Corporate,Hatchback,Ather,Gold,Delhi
+CU02044,Individual,SUV,Ola,Fleet,Mumbai
+CU02045,Individual,Delivery Van,Ola,Gold,Jaipur
+CU02046,Ride-hailing,Delivery Van,BYD,Silver,Ahmedabad
+CU02047,Ride-hailing,Sedan,Hyundai,Standard,Hyderabad
+CU02048,Corporate,Hatchback,Mahindra,Gold,Chennai
+CU02049,Ride-hailing,Hatchback,BYD,Gold,Hyderabad
+CU02050,Corporate,Delivery Van,Tata,Standard,Hyderabad
+CU02051,Corporate,SUV,Hyundai,Fleet,Jaipur
+CU02052,Individual,Two-wheeler,Tata,Fleet,Mumbai
+CU02053,Corporate,Two-wheeler,Mahindra,Fleet,Mumbai
+CU02054,Individual,SUV,Ather,Standard,Jaipur
+CU02055,Fleet,SUV,BYD,Gold,Jaipur
+CU02056,Fleet,Sedan,Hyundai,Silver,Mumbai
+CU02057,Fleet,Hatchback,Tata,Silver,Jaipur
+CU02058,Corporate,Hatchback,Mahindra,Standard,Hyderabad
+CU02059,Corporate,Hatchback,Ather,Standard,Delhi
+CU02060,Corporate,Hatchback,MG,Fleet,Pune
+CU02061,Individual,Sedan,Mahindra,Gold,Chennai
+CU02062,Ride-hailing,Hatchback,Ola,Gold,Bengaluru
+CU02063,Individual,SUV,Ather,Gold,Ahmedabad
+CU02064,Corporate,Two-wheeler,BYD,Standard,Bengaluru
+CU02065,Corporate,Hatchback,BYD,Silver,Mumbai
+CU02066,Individual,Delivery Van,Mahindra,Gold,Chennai
+CU02067,Fleet,Two-wheeler,Tata,Silver,Ahmedabad
+CU02068,Individual,Hatchback,Mahindra,Fleet,Pune
+CU02069,Individual,Delivery Van,Other,Fleet,Chennai
+CU02070,Corporate,Sedan,BYD,Silver,Chennai
+CU02071,Fleet,SUV,Mahindra,Fleet,Chennai
+CU02072,Individual,Sedan,Other,Fleet,Chennai
+CU02073,Individual,SUV,MG,Gold,Jaipur
+CU02074,Fleet,Two-wheeler,Ola,Silver,Bengaluru
+CU02075,Fleet,Two-wheeler,Hyundai,Gold,Hyderabad
+CU02076,Corporate,SUV,MG,Standard,Ahmedabad
+CU02077,Ride-hailing,Delivery Van,Hyundai,Fleet,Delhi
+CU02078,Fleet,Two-wheeler,Tata,Silver,Pune
+CU02079,Ride-hailing,SUV,Other,Standard,Bengaluru
+CU02080,Individual,Two-wheeler,Tata,Silver,Pune
+CU02081,Fleet,Delivery Van,Ola,Fleet,Chennai
+CU02082,Fleet,Two-wheeler,Mahindra,Gold,Pune
+CU02083,Corporate,SUV,MG,Standard,Pune
+CU02084,Corporate,Two-wheeler,Ola,Fleet,Ahmedabad
+CU02085,Corporate,Two-wheeler,Hyundai,Silver,Pune
+CU02086,Fleet,Hatchback,Ather,Fleet,Ahmedabad
+CU02087,Corporate,Two-wheeler,Hyundai,Gold,Pune
+CU02088,Fleet,SUV,Other,Gold,Mumbai
+CU02089,Ride-hailing,SUV,Ather,Fleet,Chennai
+CU02090,Fleet,Sedan,Tata,Silver,Ahmedabad
+CU02091,Corporate,Delivery Van,Ather,Standard,Chennai
+CU02092,Corporate,Sedan,MG,Gold,Hyderabad
+CU02093,Ride-hailing,Two-wheeler,Mahindra,Silver,Hyderabad
+CU02094,Corporate,Delivery Van,MG,Silver,Hyderabad
+CU02095,Fleet,Hatchback,Mahindra,Silver,Mumbai
+CU02096,Individual,Delivery Van,Mahindra,Standard,Jaipur
+CU02097,Individual,SUV,Mahindra,Gold,Ahmedabad
+CU02098,Ride-hailing,Delivery Van,Hyundai,Fleet,Hyderabad
+CU02099,Individual,Hatchback,Other,Fleet,Jaipur
+CU02100,Corporate,Hatchback,Hyundai,Gold,Pune
+CU02101,Corporate,Hatchback,Mahindra,Standard,Chennai
+CU02102,Fleet,Delivery Van,Ather,Gold,Jaipur
+CU02103,Individual,SUV,Tata,Fleet,Pune
+CU02104,Corporate,Sedan,Tata,Standard,Delhi
+CU02105,Fleet,Delivery Van,Ola,Silver,Delhi
+CU02106,Corporate,Two-wheeler,Hyundai,Fleet,Bengaluru
+CU02107,Ride-hailing,SUV,Hyundai,Silver,Pune
+CU02108,Fleet,Hatchback,Ola,Standard,Jaipur
+CU02109,Fleet,Sedan,Tata,Fleet,Hyderabad
+CU02110,Ride-hailing,Delivery Van,Mahindra,Gold,Jaipur
+CU02111,Fleet,SUV,Mahindra,Gold,Jaipur
+CU02112,Ride-hailing,Two-wheeler,Ather,Fleet,Hyderabad
+CU02113,Individual,Sedan,MG,Gold,Ahmedabad
+CU02114,Ride-hailing,SUV,Mahindra,Fleet,Pune
+CU02115,Fleet,Two-wheeler,Ather,Standard,Chennai
+CU02116,Ride-hailing,Sedan,Other,Fleet,Ahmedabad
+CU02117,Fleet,Hatchback,BYD,Gold,Delhi
+CU02118,Ride-hailing,Hatchback,Ather,Gold,Chennai
+CU02119,Ride-hailing,Two-wheeler,Other,Fleet,Ahmedabad
+CU02120,Corporate,Hatchback,BYD,Fleet,Delhi
+CU02121,Corporate,Hatchback,BYD,Fleet,Ahmedabad
+CU02122,Fleet,Delivery Van,Hyundai,Silver,Pune
+CU02123,Corporate,Sedan,Tata,Standard,Ahmedabad
+CU02124,Individual,SUV,Ather,Standard,Mumbai
+CU02125,Fleet,SUV,Mahindra,Silver,Ahmedabad
+CU02126,Fleet,SUV,Hyundai,Gold,Chennai
+CU02127,Ride-hailing,Sedan,Mahindra,Standard,Mumbai
+CU02128,Individual,Delivery Van,MG,Fleet,Jaipur
+CU02129,Individual,Sedan,BYD,Gold,Mumbai
+CU02130,Fleet,Sedan,Tata,Gold,Pune
+CU02131,Ride-hailing,Two-wheeler,Hyundai,Gold,Pune
+CU02132,Individual,Hatchback,Ola,Standard,Mumbai
+CU02133,Fleet,Hatchback,Ola,Silver,Hyderabad
+CU02134,Corporate,Two-wheeler,Tata,Gold,Hyderabad
+CU02135,Ride-hailing,Sedan,MG,Gold,Jaipur
+CU02136,Ride-hailing,SUV,Ola,Standard,Delhi
+CU02137,Ride-hailing,Delivery Van,BYD,Fleet,Hyderabad
+CU02138,Fleet,Two-wheeler,Tata,Fleet,Ahmedabad
+CU02139,Corporate,Delivery Van,MG,Fleet,Delhi
+CU02140,Individual,Two-wheeler,Mahindra,Fleet,Chennai
+CU02141,Ride-hailing,Delivery Van,MG,Gold,Chennai
+CU02142,Fleet,Hatchback,MG,Silver,Delhi
+CU02143,Ride-hailing,Delivery Van,Mahindra,Standard,Bengaluru
+CU02144,Ride-hailing,Delivery Van,Other,Silver,Mumbai
+CU02145,Ride-hailing,SUV,Ola,Gold,Chennai
+CU02146,Fleet,Hatchback,Ather,Fleet,Mumbai
+CU02147,Corporate,Sedan,Other,Fleet,Chennai
+CU02148,Fleet,SUV,Other,Fleet,Pune
+CU02149,Individual,Two-wheeler,MG,Fleet,Bengaluru
+CU02150,Individual,Sedan,MG,Silver,Delhi
+CU02151,Ride-hailing,Hatchback,Tata,Fleet,Jaipur
+CU02152,Fleet,Delivery Van,Other,Silver,Ahmedabad
+CU02153,Ride-hailing,Hatchback,BYD,Standard,Ahmedabad
+CU02154,Corporate,SUV,Ather,Gold,Bengaluru
+CU02155,Fleet,SUV,Mahindra,Gold,Hyderabad
+CU02156,Ride-hailing,Two-wheeler,Mahindra,Gold,Bengaluru
+CU02157,Fleet,Delivery Van,Other,Standard,Chennai
+CU02158,Ride-hailing,Sedan,Hyundai,Fleet,Pune
+CU02159,Individual,SUV,Mahindra,Silver,Pune
+CU02160,Ride-hailing,SUV,MG,Standard,Jaipur
+CU02161,Fleet,Hatchback,Ather,Silver,Chennai
+CU02162,Individual,Sedan,BYD,Gold,Ahmedabad
+CU02163,Corporate,SUV,Ola,Gold,Delhi
+CU02164,Individual,Delivery Van,Hyundai,Standard,Delhi
+CU02165,Corporate,Sedan,BYD,Standard,Bengaluru
+CU02166,Ride-hailing,SUV,BYD,Fleet,Delhi
+CU02167,Fleet,Hatchback,Mahindra,Silver,Pune
+CU02168,Fleet,Sedan,Hyundai,Fleet,Mumbai
+CU02169,Corporate,Hatchback,Tata,Silver,Jaipur
+CU02170,Ride-hailing,Two-wheeler,Ather,Gold,Pune
+CU02171,Fleet,Delivery Van,Ola,Fleet,Ahmedabad
+CU02172,Ride-hailing,SUV,BYD,Gold,Pune
+CU02173,Fleet,Sedan,BYD,Silver,Ahmedabad
+CU02174,Ride-hailing,Two-wheeler,BYD,Standard,Ahmedabad
+CU02175,Corporate,Sedan,Tata,Gold,Jaipur
+CU02176,Corporate,Two-wheeler,Mahindra,Silver,Ahmedabad
+CU02177,Corporate,Sedan,Tata,Silver,Jaipur
+CU02178,Corporate,Delivery Van,Mahindra,Standard,Hyderabad
+CU02179,Corporate,Hatchback,Ather,Gold,Mumbai
+CU02180,Corporate,Hatchback,BYD,Fleet,Ahmedabad
+CU02181,Individual,SUV,BYD,Standard,Mumbai
+CU02182,Ride-hailing,Delivery Van,Other,Fleet,Bengaluru
+CU02183,Ride-hailing,Delivery Van,MG,Standard,Chennai
+CU02184,Individual,Delivery Van,Hyundai,Silver,Bengaluru
+CU02185,Individual,Two-wheeler,MG,Standard,Jaipur
+CU02186,Individual,SUV,MG,Gold,Delhi
+CU02187,Individual,SUV,Ather,Silver,Chennai
+CU02188,Individual,Two-wheeler,Ola,Standard,Pune
+CU02189,Fleet,Delivery Van,Hyundai,Gold,Pune
+CU02190,Fleet,Two-wheeler,Tata,Gold,Delhi
+CU02191,Ride-hailing,Sedan,Tata,Gold,Hyderabad
+CU02192,Corporate,Hatchback,Ather,Fleet,Pune
+CU02193,Ride-hailing,Hatchback,MG,Standard,Bengaluru
+CU02194,Individual,Sedan,Ather,Standard,Bengaluru
+CU02195,Individual,Sedan,Ather,Fleet,Pune
+CU02196,Fleet,SUV,Mahindra,Silver,Hyderabad
+CU02197,Individual,Two-wheeler,BYD,Silver,Hyderabad
+CU02198,Fleet,Delivery Van,Ather,Fleet,Delhi
+CU02199,Fleet,SUV,Mahindra,Silver,Hyderabad
+CU02200,Corporate,Two-wheeler,BYD,Standard,Jaipur
+CU02201,Corporate,Delivery Van,Ather,Gold,Jaipur
+CU02202,Fleet,Hatchback,Ola,Silver,Delhi
+CU02203,Ride-hailing,SUV,BYD,Silver,Chennai
+CU02204,Corporate,Hatchback,Mahindra,Gold,Delhi
+CU02205,Ride-hailing,SUV,Tata,Standard,Bengaluru
+CU02206,Ride-hailing,Sedan,Other,Gold,Chennai
+CU02207,Ride-hailing,Delivery Van,Tata,Gold,Pune
+CU02208,Corporate,Hatchback,Hyundai,Fleet,Jaipur
+CU02209,Corporate,SUV,MG,Silver,Chennai
+CU02210,Corporate,Sedan,Other,Silver,Mumbai
+CU02211,Ride-hailing,Delivery Van,Other,Fleet,Ahmedabad
+CU02212,Ride-hailing,Sedan,BYD,Gold,Chennai
+CU02213,Ride-hailing,Two-wheeler,BYD,Standard,Delhi
+CU02214,Individual,Two-wheeler,Ola,Gold,Ahmedabad
+CU02215,Individual,Sedan,Hyundai,Gold,Delhi
+CU02216,Fleet,Sedan,Ather,Standard,Pune
+CU02217,Corporate,Sedan,Ather,Fleet,Ahmedabad
+CU02218,Fleet,Two-wheeler,Tata,Silver,Delhi
+CU02219,Fleet,SUV,BYD,Standard,Bengaluru
+CU02220,Fleet,Sedan,Ola,Standard,Delhi
+CU02221,Fleet,Delivery Van,Ather,Standard,Jaipur
+CU02222,Fleet,SUV,MG,Fleet,Ahmedabad
+CU02223,Fleet,Two-wheeler,Ola,Fleet,Delhi
+CU02224,Individual,Two-wheeler,Hyundai,Gold,Bengaluru
+CU02225,Ride-hailing,SUV,BYD,Fleet,Ahmedabad
+CU02226,Individual,SUV,Other,Standard,Delhi
+CU02227,Fleet,Sedan,Ather,Gold,Chennai
+CU02228,Individual,Delivery Van,Ola,Standard,Delhi
+CU02229,Fleet,Two-wheeler,Mahindra,Standard,Delhi
+CU02230,Corporate,Two-wheeler,MG,Gold,Ahmedabad
+CU02231,Fleet,Two-wheeler,Hyundai,Gold,Hyderabad
+CU02232,Ride-hailing,Two-wheeler,Tata,Gold,Ahmedabad
+CU02233,Fleet,Sedan,Ola,Standard,Jaipur
+CU02234,Individual,SUV,MG,Fleet,Mumbai
+CU02235,Fleet,SUV,Hyundai,Fleet,Jaipur
+CU02236,Individual,Two-wheeler,Ola,Fleet,Mumbai
+CU02237,Corporate,Two-wheeler,BYD,Standard,Jaipur
+CU02238,Corporate,Two-wheeler,Ather,Gold,Pune
+CU02239,Fleet,Two-wheeler,Ola,Standard,Bengaluru
+CU02240,Individual,SUV,BYD,Silver,Jaipur
+CU02241,Ride-hailing,Hatchback,Other,Gold,Mumbai
+CU02242,Individual,Two-wheeler,Other,Gold,Mumbai
+CU02243,Corporate,SUV,Ola,Gold,Hyderabad
+CU02244,Individual,Delivery Van,BYD,Silver,Hyderabad
+CU02245,Corporate,Two-wheeler,Tata,Fleet,Chennai
+CU02246,Corporate,Hatchback,MG,Gold,Mumbai
+CU02247,Ride-hailing,Sedan,Hyundai,Standard,Pune
+CU02248,Fleet,Sedan,Other,Fleet,Hyderabad
+CU02249,Corporate,Two-wheeler,Mahindra,Fleet,Mumbai
+CU02250,Individual,SUV,Ather,Standard,Bengaluru
+CU02251,Individual,Two-wheeler,MG,Gold,Hyderabad
+CU02252,Ride-hailing,Two-wheeler,Tata,Silver,Hyderabad
+CU02253,Individual,Two-wheeler,MG,Silver,Hyderabad
+CU02254,Corporate,Delivery Van,Mahindra,Standard,Chennai
+CU02255,Ride-hailing,Sedan,Ola,Gold,Bengaluru
+CU02256,Corporate,Delivery Van,Tata,Fleet,Bengaluru
+CU02257,Corporate,SUV,Tata,Fleet,Delhi
+CU02258,Individual,Two-wheeler,Hyundai,Gold,Hyderabad
+CU02259,Ride-hailing,Delivery Van,Ather,Standard,Delhi
+CU02260,Fleet,Hatchback,Ather,Silver,Pune
+CU02261,Corporate,Delivery Van,Other,Fleet,Chennai
+CU02262,Ride-hailing,Two-wheeler,Tata,Gold,Chennai
+CU02263,Corporate,SUV,Other,Silver,Jaipur
+CU02264,Ride-hailing,Sedan,Hyundai,Fleet,Hyderabad
+CU02265,Ride-hailing,Hatchback,MG,Fleet,Chennai
+CU02266,Individual,Sedan,Ather,Gold,Hyderabad
+CU02267,Corporate,Two-wheeler,Other,Standard,Bengaluru
+CU02268,Fleet,Delivery Van,Ather,Fleet,Ahmedabad
+CU02269,Individual,SUV,Other,Silver,Ahmedabad
+CU02270,Fleet,Two-wheeler,MG,Standard,Ahmedabad
+CU02271,Fleet,Sedan,MG,Gold,Bengaluru
+CU02272,Fleet,Two-wheeler,Ola,Gold,Delhi
+CU02273,Ride-hailing,Delivery Van,BYD,Gold,Chennai
+CU02274,Individual,SUV,Ola,Silver,Ahmedabad
+CU02275,Ride-hailing,Two-wheeler,BYD,Fleet,Bengaluru
+CU02276,Fleet,Two-wheeler,BYD,Standard,Chennai
+CU02277,Ride-hailing,Sedan,MG,Fleet,Ahmedabad
+CU02278,Ride-hailing,Two-wheeler,Mahindra,Standard,Delhi
+CU02279,Fleet,Delivery Van,MG,Fleet,Mumbai
+CU02280,Corporate,Delivery Van,Mahindra,Silver,Jaipur
+CU02281,Individual,SUV,Tata,Fleet,Delhi
+CU02282,Fleet,Two-wheeler,Ather,Silver,Bengaluru
+CU02283,Ride-hailing,Sedan,Ather,Silver,Hyderabad
+CU02284,Individual,Hatchback,Mahindra,Fleet,Jaipur
+CU02285,Fleet,Delivery Van,Other,Silver,Bengaluru
+CU02286,Ride-hailing,Delivery Van,MG,Gold,Bengaluru
+CU02287,Fleet,Two-wheeler,MG,Standard,Mumbai
+CU02288,Ride-hailing,Delivery Van,Other,Fleet,Pune
+CU02289,Ride-hailing,SUV,MG,Standard,Jaipur
+CU02290,Ride-hailing,Hatchback,BYD,Fleet,Mumbai
+CU02291,Corporate,Two-wheeler,Other,Fleet,Pune
+CU02292,Individual,Sedan,BYD,Standard,Bengaluru
+CU02293,Corporate,Two-wheeler,Ather,Silver,Delhi
+CU02294,Ride-hailing,Sedan,BYD,Standard,Chennai
+CU02295,Individual,Two-wheeler,Other,Silver,Hyderabad
+CU02296,Corporate,SUV,Other,Gold,Jaipur
+CU02297,Corporate,Delivery Van,BYD,Standard,Bengaluru
+CU02298,Fleet,Delivery Van,BYD,Standard,Delhi
+CU02299,Corporate,Delivery Van,Ather,Gold,Hyderabad
+CU02300,Fleet,Delivery Van,BYD,Fleet,Jaipur
+CU02301,Corporate,Sedan,Hyundai,Silver,Hyderabad
+CU02302,Ride-hailing,SUV,Mahindra,Standard,Delhi
+CU02303,Corporate,Sedan,Tata,Gold,Chennai
+CU02304,Ride-hailing,Two-wheeler,Hyundai,Gold,Bengaluru
+CU02305,Corporate,Delivery Van,Ather,Fleet,Jaipur
+CU02306,Fleet,Delivery Van,Other,Silver,Jaipur
+CU02307,Ride-hailing,Hatchback,MG,Gold,Delhi
+CU02308,Corporate,Sedan,Mahindra,Silver,Hyderabad
+CU02309,Individual,Sedan,Ather,Fleet,Jaipur
+CU02310,Individual,Delivery Van,Mahindra,Silver,Chennai
+CU02311,Individual,Two-wheeler,MG,Gold,Pune
+CU02312,Corporate,Delivery Van,MG,Standard,Jaipur
+CU02313,Fleet,Sedan,BYD,Silver,Delhi
+CU02314,Fleet,Two-wheeler,Hyundai,Standard,Hyderabad
+CU02315,Corporate,Hatchback,Mahindra,Standard,Bengaluru
+CU02316,Corporate,Hatchback,Mahindra,Silver,Delhi
+CU02317,Ride-hailing,Two-wheeler,MG,Standard,Chennai
+CU02318,Individual,Sedan,Other,Standard,Jaipur
+CU02319,Individual,Two-wheeler,Mahindra,Standard,Delhi
+CU02320,Ride-hailing,SUV,Tata,Fleet,Pune
+CU02321,Ride-hailing,Sedan,Other,Standard,Hyderabad
+CU02322,Ride-hailing,Delivery Van,BYD,Fleet,Bengaluru
+CU02323,Corporate,Delivery Van,Other,Gold,Hyderabad
+CU02324,Corporate,Delivery Van,Mahindra,Gold,Hyderabad
+CU02325,Corporate,Two-wheeler,MG,Silver,Jaipur
+CU02326,Individual,SUV,Other,Fleet,Bengaluru
+CU02327,Fleet,Hatchback,Ola,Gold,Pune
+CU02328,Ride-hailing,SUV,Hyundai,Silver,Pune
+CU02329,Fleet,Sedan,BYD,Gold,Chennai
+CU02330,Ride-hailing,Hatchback,BYD,Silver,Bengaluru
+CU02331,Corporate,Sedan,Mahindra,Fleet,Bengaluru
+CU02332,Fleet,Delivery Van,Hyundai,Gold,Jaipur
+CU02333,Ride-hailing,SUV,Mahindra,Gold,Jaipur
+CU02334,Corporate,SUV,Hyundai,Gold,Chennai
+CU02335,Corporate,SUV,Other,Gold,Ahmedabad
+CU02336,Ride-hailing,Two-wheeler,Tata,Fleet,Mumbai
+CU02337,Ride-hailing,SUV,Hyundai,Fleet,Hyderabad
+CU02338,Individual,Sedan,Mahindra,Gold,Hyderabad
+CU02339,Corporate,Hatchback,Ather,Fleet,Ahmedabad
+CU02340,Corporate,Delivery Van,Mahindra,Silver,Jaipur
+CU02341,Corporate,Hatchback,MG,Silver,Bengaluru
+CU02342,Corporate,Two-wheeler,Other,Standard,Ahmedabad
+CU02343,Ride-hailing,Sedan,BYD,Fleet,Mumbai
+CU02344,Individual,Hatchback,Ather,Gold,Chennai
+CU02345,Ride-hailing,SUV,MG,Fleet,Bengaluru
+CU02346,Individual,SUV,Ola,Silver,Bengaluru
+CU02347,Corporate,Delivery Van,Mahindra,Standard,Jaipur
+CU02348,Fleet,SUV,BYD,Gold,Mumbai
+CU02349,Fleet,Hatchback,Ather,Gold,Jaipur
+CU02350,Fleet,Sedan,Ather,Fleet,Delhi
+CU02351,Ride-hailing,SUV,Ather,Silver,Hyderabad
+CU02352,Corporate,Delivery Van,Tata,Silver,Pune
+CU02353,Ride-hailing,Two-wheeler,Ola,Fleet,Mumbai
+CU02354,Individual,Delivery Van,Ather,Standard,Ahmedabad
+CU02355,Individual,Delivery Van,Ather,Fleet,Hyderabad
+CU02356,Corporate,Hatchback,MG,Standard,Pune
+CU02357,Fleet,Delivery Van,MG,Fleet,Delhi
+CU02358,Individual,Two-wheeler,BYD,Fleet,Jaipur
+CU02359,Fleet,SUV,MG,Silver,Chennai
+CU02360,Ride-hailing,Delivery Van,Ola,Standard,Ahmedabad
+CU02361,Corporate,Hatchback,Ola,Standard,Mumbai
+CU02362,Fleet,SUV,Ola,Silver,Hyderabad
+CU02363,Fleet,Delivery Van,Ather,Fleet,Delhi
+CU02364,Corporate,Delivery Van,Hyundai,Silver,Bengaluru
+CU02365,Fleet,SUV,Hyundai,Standard,Mumbai
+CU02366,Individual,Sedan,Ather,Standard,Chennai
+CU02367,Corporate,Sedan,Mahindra,Silver,Hyderabad
+CU02368,Fleet,Two-wheeler,BYD,Silver,Delhi
+CU02369,Corporate,Hatchback,Hyundai,Fleet,Pune
+CU02370,Ride-hailing,Hatchback,Other,Silver,Ahmedabad
+CU02371,Individual,Two-wheeler,Other,Fleet,Delhi
+CU02372,Fleet,Two-wheeler,MG,Standard,Bengaluru
+CU02373,Individual,Sedan,Mahindra,Standard,Jaipur
+CU02374,Corporate,SUV,Ola,Silver,Delhi
+CU02375,Individual,Delivery Van,Ather,Fleet,Hyderabad
+CU02376,Individual,Two-wheeler,Tata,Standard,Ahmedabad
+CU02377,Ride-hailing,Two-wheeler,MG,Gold,Chennai
+CU02378,Corporate,Hatchback,Ola,Gold,Delhi
+CU02379,Individual,Two-wheeler,Other,Standard,Hyderabad
+CU02380,Corporate,Hatchback,Hyundai,Silver,Bengaluru
+CU02381,Individual,Sedan,Hyundai,Silver,Jaipur
+CU02382,Individual,Hatchback,Mahindra,Gold,Chennai
+CU02383,Ride-hailing,Sedan,Ola,Silver,Bengaluru
+CU02384,Fleet,Sedan,Ather,Standard,Bengaluru
+CU02385,Individual,Two-wheeler,Mahindra,Gold,Ahmedabad
+CU02386,Corporate,SUV,Ather,Standard,Mumbai
+CU02387,Corporate,Hatchback,Other,Standard,Bengaluru
+CU02388,Ride-hailing,Hatchback,Ola,Silver,Bengaluru
+CU02389,Individual,Hatchback,Ather,Silver,Pune
+CU02390,Ride-hailing,Hatchback,MG,Fleet,Jaipur
+CU02391,Ride-hailing,Delivery Van,Other,Silver,Mumbai
+CU02392,Corporate,Two-wheeler,Other,Gold,Bengaluru
+CU02393,Corporate,Delivery Van,Ather,Standard,Jaipur
+CU02394,Ride-hailing,Delivery Van,Mahindra,Silver,Delhi
+CU02395,Fleet,Sedan,Mahindra,Standard,Pune
+CU02396,Ride-hailing,SUV,MG,Silver,Delhi
+CU02397,Corporate,Sedan,BYD,Gold,Jaipur
+CU02398,Corporate,Sedan,Ather,Fleet,Chennai
+CU02399,Fleet,Delivery Van,Tata,Fleet,Mumbai
+CU02400,Fleet,Sedan,Tata,Silver,Mumbai
+CU02401,Fleet,Sedan,Ola,Gold,Mumbai
+CU02402,Ride-hailing,Two-wheeler,Ather,Silver,Ahmedabad
+CU02403,Ride-hailing,Sedan,Other,Gold,Jaipur
+CU02404,Individual,SUV,Ather,Gold,Bengaluru
+CU02405,Corporate,SUV,Other,Fleet,Pune
+CU02406,Corporate,Delivery Van,BYD,Standard,Chennai
+CU02407,Ride-hailing,Hatchback,Hyundai,Standard,Delhi
+CU02408,Ride-hailing,Hatchback,MG,Gold,Bengaluru
+CU02409,Corporate,SUV,Other,Fleet,Pune
+CU02410,Fleet,Two-wheeler,Mahindra,Silver,Delhi
+CU02411,Individual,Sedan,Ather,Silver,Mumbai
+CU02412,Corporate,Delivery Van,Mahindra,Silver,Chennai
+CU02413,Fleet,Hatchback,Hyundai,Silver,Bengaluru
+CU02414,Ride-hailing,Sedan,BYD,Standard,Ahmedabad
+CU02415,Corporate,Two-wheeler,Ola,Fleet,Jaipur
+CU02416,Corporate,Sedan,BYD,Standard,Pune
+CU02417,Corporate,Delivery Van,BYD,Silver,Pune
+CU02418,Individual,Two-wheeler,Hyundai,Silver,Jaipur
+CU02419,Fleet,Sedan,Ola,Silver,Ahmedabad
+CU02420,Ride-hailing,Delivery Van,Mahindra,Silver,Chennai
+CU02421,Individual,Sedan,BYD,Silver,Ahmedabad
+CU02422,Individual,Delivery Van,Hyundai,Silver,Jaipur
+CU02423,Fleet,SUV,Ather,Standard,Pune
+CU02424,Corporate,Delivery Van,MG,Fleet,Delhi
+CU02425,Ride-hailing,SUV,MG,Fleet,Bengaluru
+CU02426,Individual,SUV,BYD,Standard,Ahmedabad
+CU02427,Corporate,Hatchback,Other,Fleet,Bengaluru
+CU02428,Ride-hailing,SUV,Mahindra,Standard,Pune
+CU02429,Corporate,Sedan,Other,Fleet,Ahmedabad
+CU02430,Individual,Hatchback,BYD,Gold,Hyderabad
+CU02431,Corporate,Two-wheeler,BYD,Gold,Pune
+CU02432,Individual,Hatchback,Other,Silver,Jaipur
+CU02433,Fleet,Delivery Van,Ola,Gold,Pune
+CU02434,Ride-hailing,Delivery Van,Ola,Fleet,Mumbai
+CU02435,Individual,Delivery Van,MG,Standard,Pune
+CU02436,Fleet,SUV,Ola,Fleet,Mumbai
+CU02437,Corporate,Two-wheeler,Other,Standard,Ahmedabad
+CU02438,Ride-hailing,Hatchback,Mahindra,Silver,Mumbai
+CU02439,Corporate,Hatchback,BYD,Fleet,Mumbai
+CU02440,Ride-hailing,SUV,Ather,Gold,Chennai
+CU02441,Fleet,SUV,Other,Standard,Chennai
+CU02442,Ride-hailing,SUV,Hyundai,Silver,Chennai
+CU02443,Ride-hailing,SUV,Hyundai,Fleet,Pune
+CU02444,Corporate,SUV,Mahindra,Gold,Hyderabad
+CU02445,Individual,Hatchback,Ola,Gold,Jaipur
+CU02446,Fleet,Two-wheeler,Mahindra,Gold,Jaipur
+CU02447,Corporate,SUV,Other,Gold,Bengaluru
+CU02448,Fleet,SUV,Tata,Standard,Delhi
+CU02449,Corporate,Delivery Van,BYD,Silver,Ahmedabad
+CU02450,Individual,Sedan,MG,Standard,Ahmedabad
+CU02451,Corporate,Sedan,Ather,Gold,Ahmedabad
+CU02452,Fleet,Two-wheeler,MG,Gold,Pune
+CU02453,Corporate,Sedan,Other,Standard,Delhi
+CU02454,Fleet,SUV,Tata,Fleet,Delhi
+CU02455,Fleet,Sedan,Mahindra,Fleet,Delhi
+CU02456,Fleet,Hatchback,BYD,Silver,Mumbai
+CU02457,Ride-hailing,Two-wheeler,Ola,Silver,Ahmedabad
+CU02458,Fleet,Delivery Van,Ola,Fleet,Hyderabad
+CU02459,Corporate,SUV,Ola,Gold,Chennai
+CU02460,Fleet,SUV,Ather,Standard,Bengaluru
+CU02461,Corporate,Sedan,Hyundai,Standard,Jaipur
+CU02462,Corporate,Hatchback,Mahindra,Gold,Delhi
+CU02463,Ride-hailing,SUV,Tata,Fleet,Jaipur
+CU02464,Ride-hailing,Delivery Van,Ola,Standard,Bengaluru
+CU02465,Individual,Delivery Van,Other,Standard,Chennai
+CU02466,Ride-hailing,Sedan,MG,Gold,Pune
+CU02467,Corporate,Delivery Van,BYD,Standard,Jaipur
+CU02468,Ride-hailing,Sedan,Ola,Silver,Jaipur
+CU02469,Corporate,Delivery Van,BYD,Gold,Delhi
+CU02470,Ride-hailing,Sedan,Ather,Standard,Mumbai
+CU02471,Corporate,Delivery Van,MG,Standard,Pune
+CU02472,Ride-hailing,Sedan,Mahindra,Silver,Bengaluru
+CU02473,Fleet,Hatchback,Other,Standard,Chennai
+CU02474,Individual,Hatchback,Ola,Fleet,Ahmedabad
+CU02475,Ride-hailing,Two-wheeler,Hyundai,Gold,Bengaluru
+CU02476,Individual,SUV,Ather,Silver,Ahmedabad
+CU02477,Corporate,Two-wheeler,MG,Silver,Hyderabad
+CU02478,Ride-hailing,Sedan,Mahindra,Gold,Pune
+CU02479,Corporate,Two-wheeler,MG,Gold,Mumbai
+CU02480,Individual,Delivery Van,Tata,Gold,Pune
+CU02481,Fleet,Hatchback,Tata,Standard,Chennai
+CU02482,Ride-hailing,SUV,Tata,Gold,Pune
+CU02483,Fleet,Sedan,Other,Silver,Delhi
+CU02484,Corporate,Hatchback,Hyundai,Gold,Bengaluru
+CU02485,Ride-hailing,Sedan,Hyundai,Fleet,Mumbai
+CU02486,Individual,Delivery Van,MG,Gold,Hyderabad
+CU02487,Individual,SUV,Hyundai,Silver,Pune
+CU02488,Ride-hailing,Sedan,Hyundai,Gold,Jaipur
+CU02489,Ride-hailing,Two-wheeler,MG,Standard,Chennai
+CU02490,Fleet,SUV,Hyundai,Silver,Jaipur
+CU02491,Fleet,Two-wheeler,Tata,Gold,Mumbai
+CU02492,Ride-hailing,Delivery Van,MG,Standard,Chennai
+CU02493,Ride-hailing,Delivery Van,Mahindra,Gold,Chennai
+CU02494,Fleet,Two-wheeler,Mahindra,Gold,Ahmedabad
+CU02495,Ride-hailing,Two-wheeler,Ola,Standard,Jaipur
+CU02496,Individual,Two-wheeler,MG,Gold,Jaipur
+CU02497,Ride-hailing,SUV,Other,Gold,Mumbai
+CU02498,Individual,Sedan,MG,Gold,Bengaluru
+CU02499,Corporate,Hatchback,Tata,Standard,Hyderabad
+CU02500,Ride-hailing,Sedan,Ather,Standard,Ahmedabad

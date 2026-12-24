@@ -1,0 +1,61 @@
+StationID,StationName,City,State,Zone,ChargerType,ConnectorType,PowerKW,TotalPorts,InstallDate,Operator
+ST001,Mumbai ChargePoint 01,Mumbai,Maharashtra,Central,AC Level 2,CHAdeMO,50.0,4,2022-04-03,ChargeGrid
+ST002,Pune ChargePoint 01,Pune,Maharashtra,Central,DC Ultra-fast,CHAdeMO,11.0,10,2023-05-15,VoltWay
+ST003,Bengaluru ChargePoint 01,Bengaluru,Karnataka,Central,AC Level 2,CCS2,30.0,10,2024-05-17,VoltWay
+ST004,Delhi ChargePoint 01,Delhi,Delhi,West,AC Level 2,CHAdeMO,120.0,4,2023-07-09,E-Motion
+ST005,Hyderabad ChargePoint 01,Hyderabad,Telangana,Central,AC Level 2,CHAdeMO,120.0,6,2022-07-24,ChargeGrid
+ST006,Chennai ChargePoint 01,Chennai,Tamil Nadu,North,DC Fast,CCS2,11.0,8,2021-07-18,E-Motion
+ST007,Ahmedabad ChargePoint 01,Ahmedabad,Gujarat,South,DC Ultra-fast,Type 2,7.4,8,2024-01-04,VoltWay
+ST008,Jaipur ChargePoint 01,Jaipur,Rajasthan,East,AC Level 2,CHAdeMO,50.0,10,2023-01-11,ChargeGrid
+ST009,Mumbai ChargePoint 02,Mumbai,Maharashtra,Central,AC Level 2,CHAdeMO,30.0,6,2021-06-13,ChargeGrid
+ST010,Pune ChargePoint 02,Pune,Maharashtra,Central,DC Fast,Type 2,150.0,6,2021-11-30,E-Motion
+ST011,Bengaluru ChargePoint 02,Bengaluru,Karnataka,South,AC Level 2,CHAdeMO,50.0,2,2024-06-01,ChargeGrid
+ST012,Delhi ChargePoint 02,Delhi,Delhi,West,DC Ultra-fast,CCS2,22.0,8,2023-02-17,E-Motion
+ST013,Hyderabad ChargePoint 02,Hyderabad,Telangana,West,AC Level 2,CHAdeMO,60.0,2,2022-04-15,VoltWay
+ST014,Chennai ChargePoint 02,Chennai,Tamil Nadu,South,DC Fast,Type 2,11.0,4,2024-03-07,E-Motion
+ST015,Ahmedabad ChargePoint 02,Ahmedabad,Gujarat,North,DC Ultra-fast,Type 2,120.0,8,2021-10-20,E-Motion
+ST016,Jaipur ChargePoint 02,Jaipur,Rajasthan,North,AC Level 2,CHAdeMO,50.0,10,2023-05-28,PlugPoint
+ST017,Mumbai ChargePoint 03,Mumbai,Maharashtra,South,AC Level 2,CCS2,150.0,2,2025-03-28,VoltWay
+ST018,Pune ChargePoint 03,Pune,Maharashtra,Central,AC Level 2,CHAdeMO,22.0,8,2024-05-06,VoltWay
+ST019,Bengaluru ChargePoint 03,Bengaluru,Karnataka,East,DC Fast,CHAdeMO,150.0,10,2022-05-30,VoltWay
+ST020,Delhi ChargePoint 03,Delhi,Delhi,Central,DC Ultra-fast,CHAdeMO,50.0,6,2021-08-17,E-Motion
+ST021,Hyderabad ChargePoint 03,Hyderabad,Telangana,East,AC Level 2,Type 2,7.4,6,2023-10-23,ChargeGrid
+ST022,Chennai ChargePoint 03,Chennai,Tamil Nadu,West,AC Level 2,CHAdeMO,50.0,10,2024-06-01,ChargeGrid
+ST023,Ahmedabad ChargePoint 03,Ahmedabad,Gujarat,North,DC Fast,CCS2,7.4,10,2022-10-26,PlugPoint
+ST024,Jaipur ChargePoint 03,Jaipur,Rajasthan,Central,AC Level 2,Type 2,50.0,4,2021-04-29,ChargeGrid
+ST025,Mumbai ChargePoint 04,Mumbai,Maharashtra,West,AC Level 2,CCS2,150.0,2,2025-04-07,ChargeGrid
+ST026,Pune ChargePoint 04,Pune,Maharashtra,North,DC Ultra-fast,Type 2,22.0,6,2023-12-17,PlugPoint
+ST027,Bengaluru ChargePoint 04,Bengaluru,Karnataka,North,DC Ultra-fast,CHAdeMO,30.0,6,2023-03-29,E-Motion
+ST028,Delhi ChargePoint 04,Delhi,Delhi,East,DC Ultra-fast,Type 2,11.0,4,2022-04-06,VoltWay
+ST029,Hyderabad ChargePoint 04,Hyderabad,Telangana,South,AC Level 2,CHAdeMO,30.0,10,2022-03-28,VoltWay
+ST030,Chennai ChargePoint 04,Chennai,Tamil Nadu,Central,DC Ultra-fast,CHAdeMO,7.4,4,2021-05-19,VoltWay
+ST031,Ahmedabad ChargePoint 04,Ahmedabad,Gujarat,South,AC Level 2,CHAdeMO,30.0,6,2024-10-02,PlugPoint
+ST032,Jaipur ChargePoint 04,Jaipur,Rajasthan,North,DC Ultra-fast,CCS2,150.0,4,2025-05-26,PlugPoint
+ST033,Mumbai ChargePoint 05,Mumbai,Maharashtra,East,AC Level 2,CCS2,11.0,8,2022-12-27,PlugPoint
+ST034,Pune ChargePoint 05,Pune,Maharashtra,East,DC Fast,CHAdeMO,7.4,2,2021-05-05,PlugPoint
+ST035,Bengaluru ChargePoint 05,Bengaluru,Karnataka,South,AC Level 2,CCS2,30.0,4,2024-01-04,PlugPoint
+ST036,Delhi ChargePoint 05,Delhi,Delhi,North,DC Fast,CCS2,50.0,8,2022-05-27,VoltWay
+ST037,Hyderabad ChargePoint 05,Hyderabad,Telangana,East,DC Ultra-fast,CCS2,7.4,10,2021-01-31,VoltWay
+ST038,Chennai ChargePoint 05,Chennai,Tamil Nadu,North,AC Level 2,Type 2,150.0,8,2022-03-14,PlugPoint
+ST039,Ahmedabad ChargePoint 05,Ahmedabad,Gujarat,Central,AC Level 2,Type 2,7.4,8,2022-06-28,PlugPoint
+ST040,Jaipur ChargePoint 05,Jaipur,Rajasthan,South,DC Fast,CHAdeMO,150.0,4,2022-01-24,E-Motion
+ST041,Mumbai ChargePoint 06,Mumbai,Maharashtra,North,AC Level 2,CHAdeMO,7.4,6,2021-04-28,VoltWay
+ST042,Pune ChargePoint 06,Pune,Maharashtra,West,DC Fast,CHAdeMO,22.0,2,2023-11-07,VoltWay
+ST043,Bengaluru ChargePoint 06,Bengaluru,Karnataka,North,AC Level 2,CHAdeMO,11.0,4,2023-04-07,VoltWay
+ST044,Delhi ChargePoint 06,Delhi,Delhi,West,AC Level 2,CHAdeMO,7.4,10,2021-06-17,PlugPoint
+ST045,Hyderabad ChargePoint 06,Hyderabad,Telangana,West,DC Ultra-fast,CHAdeMO,60.0,6,2022-02-23,E-Motion
+ST046,Chennai ChargePoint 06,Chennai,Tamil Nadu,North,DC Fast,Type 2,22.0,6,2023-07-26,E-Motion
+ST047,Ahmedabad ChargePoint 06,Ahmedabad,Gujarat,Central,AC Level 2,Type 2,11.0,2,2024-01-07,ChargeGrid
+ST048,Jaipur ChargePoint 06,Jaipur,Rajasthan,West,DC Fast,CCS2,60.0,2,2022-05-16,E-Motion
+ST049,Mumbai ChargePoint 07,Mumbai,Maharashtra,South,AC Level 2,Type 2,50.0,10,2025-07-11,VoltWay
+ST050,Pune ChargePoint 07,Pune,Maharashtra,West,DC Fast,CHAdeMO,11.0,4,2022-06-26,VoltWay
+ST051,Bengaluru ChargePoint 07,Bengaluru,Karnataka,Central,DC Ultra-fast,CHAdeMO,22.0,6,2022-08-01,ChargeGrid
+ST052,Delhi ChargePoint 07,Delhi,Delhi,South,AC Level 2,CHAdeMO,50.0,10,2023-09-28,E-Motion
+ST053,Hyderabad ChargePoint 07,Hyderabad,Telangana,Central,AC Level 2,CHAdeMO,120.0,6,2021-04-01,VoltWay
+ST054,Chennai ChargePoint 07,Chennai,Tamil Nadu,South,AC Level 2,CHAdeMO,50.0,4,2025-02-27,PlugPoint
+ST055,Ahmedabad ChargePoint 07,Ahmedabad,Gujarat,West,DC Ultra-fast,Type 2,7.4,2,2021-06-04,ChargeGrid
+ST056,Jaipur ChargePoint 07,Jaipur,Rajasthan,West,AC Level 2,Type 2,22.0,8,2021-09-19,VoltWay
+ST057,Mumbai ChargePoint 08,Mumbai,Maharashtra,South,DC Fast,CCS2,60.0,4,2024-10-28,ChargeGrid
+ST058,Pune ChargePoint 08,Pune,Maharashtra,Central,DC Fast,CHAdeMO,120.0,10,2025-03-15,ChargeGrid
+ST059,Bengaluru ChargePoint 08,Bengaluru,Karnataka,North,AC Level 2,CCS2,120.0,2,2022-01-03,E-Motion
+ST060,Delhi ChargePoint 08,Delhi,Delhi,East,DC Ultra-fast,CHAdeMO,30.0,6,2021-11-23,VoltWay
